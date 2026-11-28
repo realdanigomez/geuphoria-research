@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Stop Trying Every Marketing Channel at Once, Do THIS Instead",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-07T17:55:46.561467",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Brutally Honest Advice to My Younger Poorer Self",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-08T21:49:57.503178",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "The Pricing Trick That Saved My Business (It's So Easy)",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2979,33 @@
       "status": "keep",
       "reason": "Direct reference to Dan Martell with counterintuitive marketing principle applicable to fitness coaching positioning and customer acquisition strategy",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Who to Look For",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-11-28T21:32:27.121112",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Alex Hormozi—no specific, actionable intelligence present to extract or apply",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The #1 Mistake Most Business Owners Make",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-11-28T21:32:33.564656",
+      "status": "reject",
+      "reason": "Title promises actionable insight but finding contains only a search query with no actual content, strategies, or specific mistakes detailed to extract business value from.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1432,
+    "scanned": 1434,
     "kept": 363,
-    "rejected": 1065,
-    "last_scan": "2026-11-28T13:54:26.375400",
+    "rejected": 1067,
+    "last_scan": "2026-11-28T21:33:30.448151",
     "platforms": [
       "YouTube",
       "Google",
