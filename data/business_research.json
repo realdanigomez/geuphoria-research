@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Talk to strangers",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-11T22:16:58.485175",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Manage your energy flows",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Search query alone with no actual content, insights, or extracted information from Alex Hormozi material provided",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "People with ADHD are destined to be successful",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-11-30T01:35:47.144453",
+      "status": "reject",
+      "reason": "Title is clickbait speculation without substantive business insights; search reference alone doesn't indicate the content contains actual Dan Martell teachings or actionable business strategy relevant to fitness coaching operations.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1442,
+    "scanned": 1443,
     "kept": 364,
-    "rejected": 1074,
-    "last_scan": "2026-11-29T19:32:34.478805",
+    "rejected": 1075,
+    "last_scan": "2026-11-30T01:36:44.298352",
     "platforms": [
       "YouTube",
       "Google",
