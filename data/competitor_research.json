@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Additional KPI questions",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T00:59:15.586886",
-      "status": "reject",
-      "reason": "Search query alone provides no actual content, strategy, offers, or positioning intelligence about Charlie Johnson or fitness business coaching—just a search term without findings or data.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Cost per follower and ad returns",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T00:59:16.359324",
-      "status": "reject",
-      "reason": "Search query alone without actual findings, content, or intelligence about Charlie Johnson's strategy, offers, positioning, or business model.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "LTV to CAC ratio explained",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T00:59:17.381060",
-      "status": "reject",
-      "reason": "Title indicates generic LTV/CAC metrics content; search term alone doesn't confirm the finding contains specific intelligence about fitness business coaches, their strategies, offers, or positioning—likely generic business metric explanation.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Client lifespan benchmarks",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T00:59:18.150856",
-      "status": "reject",
-      "reason": "Search query alone provides no actual intelligence about Charlie Johnson's strategy, content, offers, or positioning—only confirms he exists as a search result.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "From $83K to $100K/Month: The Sales Call and Offer Plan | Fitness Business Growth",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T22:10:41.363193",
-      "status": "keep",
-      "reason": "Contains specific revenue benchmarks ($83K to $100K/month) and documented sales/offer strategy from a known fitness business coach, providing actionable intelligence on scaling tactics for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Focus on sales calls",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T22:10:42.048475",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual intelligence about Charlie Johnson's strategy, content, offers, positioning, or business model.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Instagram story CTA strategy",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T22:10:42.750445",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual intelligence about strategy, content, offers, or positioning. No substantive competitive data is provided.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Tracking metrics and team KPIs",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-05T22:10:43.499073",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, metrics, strategy, or actionable intelligence about the competitor or their business offerings.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "CRM and tagging system",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Finding mentions Charlie Johnson but contains no actual content, strategy, offers, or positioning intelligence—only a generic problem statement without specific business-building insights.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Trying to Niche Down: How Values-Based Branding Attracts High-Paying Fitness Clients | Online",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:24.039067",
+      "status": "keep",
+      "reason": "Charlie Johnson is a known fitness business coach; this content likely contains specific positioning and client acquisition strategies applicable to online fitness coaching businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Niche vs broad content dilemma",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:24.923260",
+      "status": "reject",
+      "reason": "Finding mentions Charlie Johnson but contains no specific details about his strategy, offers, positioning, or business-building approach—just a generic content scope question without competitive intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Advice to stay broad but congruent",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:25.745697",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about business strategy, offers, or positioning from Charlie Johnson or competitors.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Values-based coaching business concept",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:26.622668",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Charlie Johnson's business strategy, offers, or methods that would be actionable for online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Broad and sniper content strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:27.482093",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, strategy details, content examples, offers, or positioning information from Charlie Johnson provides no actionable intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Drop specific sniper content",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:28.263608",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, findings, or intelligence about Charlie Johnson's strategy, offers, positioning, or methods provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Better known beats best",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:29.227499",
+      "status": "reject",
+      "reason": "No specific intelligence provided about Charlie Johnson's strategy, content, offers, or positioning—only a search query title without substantive details about his business coaching approach or methods.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Every Business Model Can Work: High-Ticket Coaching vs Low-Ticket Strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-03T16:16:30.105335",
+      "status": "keep",
+      "reason": "Direct competitor intelligence on Charlie Johnson (fitness business coach) comparing high-ticket vs low-ticket business models—core strategic frameworks for online fitness coaches building their business",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1633,
-    "kept": 253,
-    "rejected": 1366,
-    "last_scan": "2026-12-02T13:32:48.380997",
+    "scanned": 1641,
+    "kept": 255,
+    "rejected": 1372,
+    "last_scan": "2026-12-03T16:17:28.216802",
     "platforms": [
       "YouTube",
       "Google",
