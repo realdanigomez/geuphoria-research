@@ -1212,16 +1212,6 @@
     },
     {
       "source": "YouTube",
-      "title": "The $4K to $10K/Month Plan: Offer, Pricing, and Resell Tactics for Dubai Fitness Coaches",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-06T17:38:17.179284",
-      "status": "keep",
-      "reason": "Contains specific pricing strategy ($4K-$10K/month), offer structure, and resell tactics directly applicable to fitness coaching business models, attributed to known fitness business coach Charlie Johnson.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "The 'Insurance Policy' Pricing Strategy: How To Charge 3K For 12-Month Coaching Programs",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1568,6 +1558,16 @@
       "time": "2026-12-03T16:16:30.105335",
       "status": "keep",
       "reason": "Direct competitor intelligence on Charlie Johnson (fitness business coach) comparing high-ticket vs low-ticket business models—core strategic frameworks for online fitness coaches building their business",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "80% Profit Margin On Coaching: How To Scale Your Fitness Team Without Losing Money",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-04T08:58:59.456709",
+      "status": "keep",
+      "reason": "Direct reference to Charlie Johnson (established fitness business coach) with specific topic on profit margins and scaling coaching teams—core business intelligence for online fitness coaches seeking to build sustainable operations.",
       "track": "competitor"
     },
     {
@@ -2433,17 +2433,17 @@
   ],
   "stats": {
     "niche_kept": 368,
-    "niche_rejected": 596,
-    "niche_scanned": 965,
-    "comp_kept": 255,
-    "comp_rejected": 1372,
-    "comp_scanned": 1641,
+    "niche_rejected": 597,
+    "niche_scanned": 966,
+    "comp_kept": 256,
+    "comp_rejected": 1379,
+    "comp_scanned": 1649,
     "busi_kept": 365,
-    "busi_rejected": 1076,
-    "busi_scanned": 1445,
-    "last_scan": "2026-12-03T16:18:34.162368",
-    "total_kept": 988,
-    "total_rejected": 3044,
+    "busi_rejected": 1077,
+    "busi_scanned": 1446,
+    "last_scan": "2026-12-04T09:01:07.121153",
+    "total_kept": 989,
+    "total_rejected": 3053,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "El estado mental de una persona que se siente en peligro",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-16T09:02:36.552753",
-      "status": "reject",
-      "reason": "Article is in Spanish about mental states of people in danger; no evidence it contains specific, actionable intelligence about fitness coach burnout, pain points, or business challenges despite the search query tag.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Las zonas de recuperación y excelencia",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "keep",
       "reason": "Directly addresses two critical pain points: client acquisition strategy and monetization/pricing, both foundational to scaling a fitness coaching business profitably.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Day In The Life of a 23 Year Old Online Fitness Coach",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-04T08:57:50.145831",
+      "status": "reject",
+      "reason": "Content is anecdotal lifestyle content without specific insights into pain points, struggles, or operational challenges that online fitness coaches face. No actionable intelligence about business problems, systems, or scaling.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 965,
+    "scanned": 966,
     "kept": 368,
-    "rejected": 596,
-    "last_scan": "2026-12-03T16:16:16.695894",
+    "rejected": 597,
+    "last_scan": "2026-12-04T08:58:52.375358",
     "platforms": [
       "Reddit",
       "YouTube",
