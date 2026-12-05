@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The problem with instant joy",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:13.686437",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Applying chunking to business",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:13.827744",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Reverse engineering goals",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:13.966441",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Living in day-tight compartments",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:14.130918",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Realistic expectations",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:14.281098",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The truth about success",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-12T08:35:14.431895",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How to work 12+ hrs a day like a millionaire",
       "text": "Search: Charlie Morgan business",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Title is clickbait with no actual content, business insight, or strategy provided. Only a name reference without context, details, or actionable intelligence.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-05T00:38:50.458066",
+      "status": "keep",
+      "reason": "Alex Hormozi content on monetization principles directly applicable to positioning and pricing fitness coaching services, a core business model challenge for fitness coaches",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The one-person company model",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-05T00:38:56.845662",
+      "status": "keep",
+      "reason": "Dan Martell is an influential business strategist known for expertise in scaling one-person companies and founder-led businesses, directly applicable to coaching business models and creator economy growth strategies.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Identifying market pain",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-05T00:38:57.695386",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies provided; no specific business intelligence to extract or apply",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building an inbox agent",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-05T00:38:58.611270",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business strategy from Dan Martell to extract actionable intelligence for fitness coaching business",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building a delivery agent",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-05T00:38:59.432407",
+      "status": "reject",
+      "reason": "Search query alone without actual content, article, or insights from Dan Martell provided—no actionable business intelligence to evaluate.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building a marketing agent",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-05T00:39:00.240147",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or insights from Dan Martell—no actionable intelligence present to evaluate.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1446,
-    "kept": 365,
-    "rejected": 1077,
-    "last_scan": "2026-12-04T17:50:45.020190",
+    "scanned": 1452,
+    "kept": 367,
+    "rejected": 1081,
+    "last_scan": "2026-12-05T00:39:58.799754",
     "platforms": [
       "YouTube",
       "Google",
