@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "La felicidad",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-16T09:02:38.962365",
-      "status": "reject",
-      "reason": "Title is unrelated to fitness coaching (appears to be Spanish for \"happiness\"), and the search term alone without actual content/data provides no specific, actionable intelligence about coach pain points or problems.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "La cordialidad",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "keep",
       "reason": "Directly addresses coach burnout and work-life balance challenges—a core pain point affecting retention, mental health, and business sustainability for online fitness coaches.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Start Online Fitness Coaching in 2026 (Everything you Need to Know)",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-05T23:47:59.254614",
+      "status": "reject",
+      "reason": "Generic how-to guide lacks specific insight into actual pain points, struggles, or systems that coaches face—no actionable intelligence on their real problems, income challenges, or scaling issues.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 967,
+    "scanned": 968,
     "kept": 369,
-    "rejected": 597,
-    "last_scan": "2026-12-05T17:44:20.558645",
+    "rejected": 598,
+    "last_scan": "2026-12-05T23:49:01.640274",
     "platforms": [
       "Reddit",
       "YouTube",
