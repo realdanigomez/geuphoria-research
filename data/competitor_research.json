@@ -2,126 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Emphasizing your unique perspective",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T20:24:36.408883",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or intelligence about Charlie Johnson's strategy, offers, or positioning for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Niche down to Dubai mums",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T20:24:37.449920",
-      "status": "reject",
-      "reason": "Finding mentions Charlie Johnson Fitness as search context but contains no actual intelligence about his strategy, offers, positioning, or business model—only a vague niche suggestion unrelated to fitness coaching business builders.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Time management with Pareto",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T20:24:38.407344",
-      "status": "reject",
-      "reason": "No specific intelligence provided about the content, offer, strategy, or positioning of Charlie Johnson or other fitness business coaches. Title only mentions generic time management concept without details on how it applies to online fitness coaching businesses.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Plan tomorrow today",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T20:24:39.090511",
-      "status": "reject",
-      "reason": "Search term only, no actual intelligence about Charlie Johnson's strategy, content, offers, or positioning included",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why You Must Spend Money to Grow: The Advice That Changed My Business - Fitness Coach Scaling Tips",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:00.801646",
-      "status": "reject",
-      "reason": "Title suggests generic business advice about spending money rather than specific intelligence about fitness coach business models, strategies, offers, or positioning from Charlie Johnson or similar mentors.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Advice for new entrepreneurs",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:01.608373",
-      "status": "reject",
-      "reason": "Search query alone provides no actual content, strategy, offers, or positioning details about Charlie Johnson or fitness business coaching—just a search term without findings.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Spending money with trust",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:02.388883",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning intelligence about Charlie Johnson or fitness business coaching practices.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Lessons from starting over",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:03.339132",
-      "status": "reject",
-      "reason": "No specific intelligence provided about business strategy, content, offers, or positioning. Only a search query title without actual lesson details or actionable insights about coaching business building.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Win or learn mentality",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:04.251749",
-      "status": "reject",
-      "reason": "No specific intelligence provided about business strategy, offers, positioning, or programs - only a generic mindset concept with a search query that lacks substantive competitive data.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Outgrowing friends circle",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:05.109053",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or intelligence about Charlie Johnson's business strategy, offers, or positioning provides no actionable competitor information.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Investing in your business",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:05.986068",
-      "status": "reject",
-      "reason": "Search query alone provides no actual content, strategy, offers, or positioning information about Charlie Johnson's business coaching—just a search term without findings.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Fear of charging more",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-07T23:48:06.750437",
-      "status": "reject",
-      "reason": "Search query alone without actual content analysis or specific business intelligence about coaching strategies, pricing models, or positioning tactics",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "The 'First Story' Rule That Gets 10x More Views: Instagram Stories for Fitness Coaches",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2879,133 @@
       "status": "reject",
       "reason": "Search query alone without actual findings about Charlie Johnson's strategy, content, offers, or positioning provides no actionable intelligence.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How To Stop Wasting Your Life | The Bedros Keuilian Show E0137",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-07T14:39:30.220737",
+      "status": "keep",
+      "reason": "Direct content from Bedros Keuilian, a primary fitness business coach competitor; likely contains strategy/positioning insights relevant to online fitness coach business building",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "7 Steps to Unbreakable Discipline (Most Men Quit at Step 3) | Ep. 0191",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-07T14:39:31.487326",
+      "status": "reject",
+      "reason": "This is a general discipline/mindset content piece, not business intelligence about how fitness coaches build their coaching businesses. No strategy, offers, positioning, or business model insights are evident from the title.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Discipline System",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-07T14:39:32.369027",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Bedros Keuilian's strategy, offers, or positioning that could inform business decisions.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "High School Story",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-07T14:39:33.209358",
+      "status": "reject",
+      "reason": "Search query alone with no content, strategy, offer details, or business intelligence about Bedros Keuilian or his coaching methodology provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Surprising Business Value of a Bad Golf Game: Millionaire Networking in Dubai",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:36.811205",
+      "status": "reject",
+      "reason": "Title discusses golf networking in Dubai with no fitness business coaching content, strategy, offers, or positioning details relevant to online fitness coaches building their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Introducing the golf group",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:37.669884",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Charlie Johnson or fitness business coaching intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hiring a funnel builder",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:38.416502",
+      "status": "reject",
+      "reason": "Search term only, no actual content about Charlie Johnson's strategy, offers, or business model provided",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "First swings and sliced ball",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:39.173296",
+      "status": "reject",
+      "reason": "Title and text do not match search query; appears to be golf-related content, not fitness business coaching intelligence",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Second hole and holding our own",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:39.949485",
+      "status": "reject",
+      "reason": "Search query alone provides no specific intelligence about strategy, content, offers, or positioning—actual findings content needed to evaluate competitor value.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Golf shots and viral talk",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:40.826364",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about fitness business coaching strategies, offers, or positioning. No substantive data to analyze.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Short game and sand trap",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:41.738564",
+      "status": "reject",
+      "reason": "Title refers to golf terminology unrelated to fitness business coaching; search query alone doesn't confirm the article contains actionable intelligence about online fitness coach business building",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Final reflections and ribbing",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-07T14:39:42.753225",
+      "status": "reject",
+      "reason": "No actual content provided about Charlie Johnson's business strategy, offers, positioning, or methods - only a search query title without substantive intelligence about how he helps online fitness coaches build their business.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1657,
-    "kept": 257,
-    "rejected": 1386,
-    "last_scan": "2026-12-07T03:44:48.146186",
+    "scanned": 1669,
+    "kept": 258,
+    "rejected": 1397,
+    "last_scan": "2026-12-07T14:40:40.036468",
     "platforms": [
       "YouTube",
       "Google",
