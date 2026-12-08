@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "AI Isn't A Tech Problem, It's A Leadership Problem",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-14T00:29:37.701852",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Just Take Action",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "A critique/opinion piece about Alex Hormozi lacks specific business strategies, actionable insights, or substantive content intelligence that would inform fitness coaching business decisions or content strategy.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Every Business Lesson That Made Me a Centi-Millionaire",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-08T04:00:25.770725",
+      "status": "keep",
+      "reason": "Alex Hormozi is a highly influential business thinker with proven expertise in scaling businesses and monetization strategies; content from him typically contains specific, actionable frameworks applicable to fitness coaching business models and creator economy strategies.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1462,
-    "kept": 368,
+    "scanned": 1463,
+    "kept": 369,
     "rejected": 1090,
-    "last_scan": "2026-12-07T14:41:44.488241",
+    "last_scan": "2026-12-08T04:01:28.841805",
     "platforms": [
       "YouTube",
       "Google",
