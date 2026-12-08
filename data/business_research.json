@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Just Take Action",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-14T05:15:15.279207",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How I Give Feed Back",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "keep",
       "reason": "Alex Hormozi is a highly influential business thinker with proven expertise in scaling businesses and monetization strategies; content from him typically contains specific, actionable frameworks applicable to fitness coaching business models and creator economy strategies.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "15 Harsh Business Lessons I Learned in 2026",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-08T15:19:23.447156",
+      "status": "reject",
+      "reason": "Title promises lessons but no actual content provided to evaluate; search result alone without substantive details cannot confirm actionable business insights or strategies.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1463,
+    "scanned": 1464,
     "kept": 369,
-    "rejected": 1090,
-    "last_scan": "2026-12-08T04:01:28.841805",
+    "rejected": 1091,
+    "last_scan": "2026-12-08T15:20:26.796121",
     "platforms": [
       "YouTube",
       "Google",
