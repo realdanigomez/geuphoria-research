@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Post case studies with captions",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T11:26:51.309809",
-      "status": "reject",
-      "reason": "Finding identifies a search term but contains no actual intelligence about strategy, content, offers, positioning, or business-building methods of fitness business coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Present client results clearly",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T11:26:52.276625",
-      "status": "reject",
-      "reason": "The finding only identifies a search query for Charlie Johnson without providing any actual intelligence about his strategy, content, offers, positioning, or specific business-building methods that would be actionable for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Make bio more specific",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T11:26:53.086219",
-      "status": "reject",
-      "reason": "Search query alone provides no actual intelligence about Charlie Johnson's strategy, content, offers, or positioning—only confirms he exists as a potential competitor to research further.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Storytell about gymnastics skills",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T11:26:53.868400",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, intelligence, or details about business strategy, offers, positioning, or coaching methods.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "From 30% to 60%: How a Hybrid Offer Unlocked 3x Growth in Our Coaching Business",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T17:11:30.290838",
-      "status": "keep",
-      "reason": "Direct case study from fitness business coach showing specific hybrid offer strategy that increased revenue 2x, provides actionable framework for scaling coaching businesses",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Identifying the hidden problem",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-08T17:11:31.198515",
-      "status": "reject",
-      "reason": "Search query alone provides no actual intelligence about Charlie Johnson's strategy, content, offers, or positioning — would need the actual search results to extract useful competitor data.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Sales team and low close rate",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Search query alone provides no actual content, strategy, or business intelligence about Charlie Johnson's offerings, positioning, or methods for fitness coaches",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why Clients Need a Trigger to Sign Up: Fitness Business Team Call Insights",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:22.654680",
+      "status": "keep",
+      "reason": "Contains insights from Charlie Johnson (established fitness business coach) on client acquisition psychology and sales mechanics directly applicable to building an online fitness coaching business",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Scaling with coaching and ads",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:23.519922",
+      "status": "reject",
+      "reason": "Search query alone provides no actual content, strategy, or business intelligence about Charlie Johnson's coaching methods, offers, or positioning—just a search term without findings or analysis.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Team call and content review",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:24.240943",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, strategy details, or intelligence about how Charlie Johnson or similar coaches help online fitness coaches build their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Video performance and pipeline",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:25.018443",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, or intelligence about Charlie Johnson's strategy, offers, positioning, or business approach. No actionable data provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Client frustrations and triggers",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:25.724028",
+      "status": "reject",
+      "reason": "Search query alone with no actual content about Charlie Johnson's strategy, offers, positioning, or business model that would provide actionable competitive intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Industry-wide quiet period",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-09T01:24:26.371315",
+      "status": "reject",
+      "reason": "Search query alone without results, strategy details, or specific business intelligence about how Charlie Johnson helps fitness coaches build their business.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1673,
-    "kept": 259,
-    "rejected": 1400,
-    "last_scan": "2026-12-08T15:19:21.653716",
+    "scanned": 1679,
+    "kept": 260,
+    "rejected": 1405,
+    "last_scan": "2026-12-09T01:25:24.511812",
     "platforms": [
       "YouTube",
       "Google",
