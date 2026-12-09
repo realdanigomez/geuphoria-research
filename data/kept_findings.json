@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The Best Ways To Get Clients As A Personal Trainer (Ranked)",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-17T00:02:55.912628",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition, a primary pain point for online fitness coaches; ranking format suggests comparative strategies that could inform marketing and business development decisions.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Close More Fitness Coaching Clients (LIVE Objection Handling)",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-17T10:14:54.709089",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition pain point with tactical objection handling techniques that fitness coaches struggle with most when converting prospects",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Ranking EVERY Way To Get Clients for Online Coaches",
       "text": "Search: fitness coach getting clients",
       "url": "",
@@ -1232,6 +1212,26 @@
     },
     {
       "source": "YouTube",
+      "title": "DMs to PIFs: Full Breakdown for Online Fitness Coaches",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:18.367107",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition (DMs to PIFs/paid inquiries), a core pain point for online fitness coaches scaling their business",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The ULTIMATE Funnel for Scaling Online Fitness Coaches with Facebook Ads",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:19.128341",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition (pain point) for online fitness coaches using a specific paid ad channel; offers scaling methodology relevant to business growth",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "The EASIEST Way to make over $100k/mo in 2026 (Full Breakdown)",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1602,13 +1602,13 @@
     },
     {
       "source": "YouTube",
-      "title": "How I Give Feed Back",
-      "text": "Search: Alex Hormozi",
+      "title": "Stop Chasing Every Platform: The One-Platform Strategy That Built My Online Coaching Business",
+      "text": "Search: Charlie Johnson fitness business",
       "url": "",
-      "time": "2026-10-14T05:15:15.438833",
+      "time": "2026-12-09T13:14:30.004204",
       "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
+      "reason": "Directly addresses business strategy for online coaching (platform selection/focus), likely contains actionable positioning and growth tactics from Charlie Johnson, a known fitness business coach.",
+      "track": "competitor"
     },
     {
       "source": "YouTube",
@@ -2492,18 +2492,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 370,
-    "niche_rejected": 598,
-    "niche_scanned": 969,
-    "comp_kept": 260,
+    "niche_kept": 372,
+    "niche_rejected": 602,
+    "niche_scanned": 975,
+    "comp_kept": 261,
     "comp_rejected": 1405,
-    "comp_scanned": 1679,
+    "comp_scanned": 1680,
     "busi_kept": 369,
-    "busi_rejected": 1091,
-    "busi_scanned": 1464,
-    "last_scan": "2026-12-09T01:26:29.539281",
-    "total_kept": 999,
-    "total_rejected": 3094,
+    "busi_rejected": 1092,
+    "busi_scanned": 1465,
+    "last_scan": "2026-12-09T13:16:32.177301",
+    "total_kept": 1002,
+    "total_rejected": 3099,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "La compasión",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-16T09:02:41.172127",
-      "status": "reject",
-      "reason": "The content appears to be in Spanish about \"compassion\" with no evidence of addressing specific fitness coach pain points, struggles, or actionable business intelligence despite the burnout search tag.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Best Ways To Get Clients As A Personal Trainer (Ranked)",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-17T00:02:55.912628",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition, a primary pain point for online fitness coaches; ranking format suggests comparative strategies that could inform marketing and business development decisions.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Get Clients at a Gym in 2026 | Become A Personal Trainer w/ SUF CPT",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-17T10:14:53.852928",
-      "status": "reject",
-      "reason": "Generic personal trainer certification content with no insight into online coaching business models, scaling strategies, or specific pain points of established online fitness coaches.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Close More Fitness Coaching Clients (LIVE Objection Handling)",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-17T10:14:54.709089",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition pain point with tactical objection handling techniques that fitness coaches struggle with most when converting prospects",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "10 Minute Upper Body Dumbbell Burnout [Muscle Building Workout]",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T19:09:23.376543",
-      "status": "reject",
-      "reason": "This is a workout program, not intelligence about fitness coaches' business problems, pain points, or operations. It's content for end-users, not coaches.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "ARM CIRCLES",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T19:09:24.274352",
-      "status": "reject",
-      "reason": "Generic fitness exercise content with no insight into fitness coach business problems, pain points, or operational challenges",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "NEUTRAL CHEST PRESS",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "keep",
       "reason": "Directly addresses a major pain point (burnout) affecting fitness coaches' sustainability and business viability; potential to contain strategies for prevention, recovery, or systemic solutions that coaches need.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "DMs to PIFs: Full Breakdown for Online Fitness Coaches",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:18.367107",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition (DMs to PIFs/paid inquiries), a core pain point for online fitness coaches scaling their business",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The ULTIMATE Funnel for Scaling Online Fitness Coaches with Facebook Ads",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:19.128341",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition (pain point) for online fitness coaches using a specific paid ad channel; offers scaling methodology relevant to business growth",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The traditional \\",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:20.689390",
+      "status": "reject",
+      "reason": "Too vague and incomplete - no actual finding, data, or insight provided about fitness coaches' specific pain points, struggles, or solutions. Requires the actual search results or finding content to evaluate relevance.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Schedule a call with my team",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:21.476376",
+      "status": "reject",
+      "reason": "Generic call-to-action with no specific insight into fitness coach pain points, problems, or solutions. No actionable intelligence about their struggles or needs.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Free training page",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:22.216101",
+      "status": "reject",
+      "reason": "Generic search term with no specific insights into coach pain points, struggles, or solutions—lacks actionable data on actual problems or needs.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Video training",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-09T13:13:23.158645",
+      "status": "reject",
+      "reason": "Generic search term with no specific insight into coach pain points, struggles, systems, or business challenges—lacks actionable intelligence about their actual problems.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 969,
-    "kept": 370,
-    "rejected": 598,
-    "last_scan": "2026-12-09T01:24:15.353156",
+    "scanned": 975,
+    "kept": 372,
+    "rejected": 602,
+    "last_scan": "2026-12-09T13:14:22.952239",
     "platforms": [
       "Reddit",
       "YouTube",
