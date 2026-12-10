@@ -1232,6 +1232,16 @@
     },
     {
       "source": "YouTube",
+      "title": "If I were to start over as an online fitness coach, this is how I'd make 150k a year (copy me)",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:14.033677",
+      "status": "keep",
+      "reason": "Directly addresses income goal ($150k/year) and provides a replicable system/blueprint for scaling, which is a primary pain point for online fitness coaches seeking to increase revenue and move beyond one-on-one coaching limitations.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "Do You Know How Much Money Your New Followers Actually Make? Tracking Ad Spend For Coaches",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1609,16 +1619,6 @@
       "status": "keep",
       "reason": "Direct reference to Charlie Johnson (known fitness business coach) with focus on sales psychology and client acquisition—core intelligence for online fitness coaches building their business",
       "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Trade Earning for Learning",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-14T05:15:16.076288",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
     },
     {
       "source": "YouTube",
@@ -2462,18 +2462,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 372,
-    "niche_rejected": 602,
-    "niche_scanned": 975,
+    "niche_kept": 373,
+    "niche_rejected": 606,
+    "niche_scanned": 980,
     "comp_kept": 262,
     "comp_rejected": 1411,
     "comp_scanned": 1687,
     "busi_kept": 369,
-    "busi_rejected": 1095,
-    "busi_scanned": 1468,
-    "last_scan": "2026-12-10T04:27:34.205192",
-    "total_kept": 1003,
-    "total_rejected": 3108,
+    "busi_rejected": 1096,
+    "busi_scanned": 1469,
+    "last_scan": "2026-12-10T20:02:28.272244",
+    "total_kept": 1004,
+    "total_rejected": 3113,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

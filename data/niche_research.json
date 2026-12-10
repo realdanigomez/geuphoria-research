@@ -2,56 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "NEUTRAL CHEST PRESS",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T19:09:25.278085",
-      "status": "reject",
-      "reason": "Contains generic exercise instruction unrelated to the search query about coach burnout; no insights into fitness coaches' actual pain points, struggles, or business challenges.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "WIDE CHEST PRESS",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T19:09:26.355955",
-      "status": "reject",
-      "reason": "Generic exercise tutorial unrelated to fitness coaches' business challenges, pain points, or operations. Does not address coaching, marketing, client acquisition, scaling, or burnout.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "CHEST FLY",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T19:09:27.601032",
-      "status": "reject",
-      "reason": "The finding is about a chest fly exercise, not about fitness coach burnout. The search query doesn't match the content provided, making this irrelevant to understanding coach pain points, business challenges, or scaling issues.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Introduction to fitness",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T22:19:56.331711",
-      "status": "reject",
-      "reason": "Generic introductory content with no specific insights into fitness coaches' burnout causes, solutions, or business challenges that would inform coaching strategies or systems.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Sustainable training defined",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-09-17T22:19:57.489960",
-      "status": "reject",
-      "reason": "Contains generic fitness training content with no specific insights into fitness coach business operations, pain points, or solutions. The burnout search intent is present but the actual finding lacks actionable business intelligence.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Pillar 1: Enjoyable movement",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2949,63 @@
       "status": "reject",
       "reason": "Generic search term with no specific insight into coach pain points, struggles, systems, or business challenges—lacks actionable intelligence about their actual problems.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "If I were to start over as an online fitness coach, this is how I'd make 150k a year (copy me)",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:14.033677",
+      "status": "keep",
+      "reason": "Directly addresses income goal ($150k/year) and provides a replicable system/blueprint for scaling, which is a primary pain point for online fitness coaches seeking to increase revenue and move beyond one-on-one coaching limitations.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Content that converts",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:14.839326",
+      "status": "reject",
+      "reason": "Generic search term without specific insight into pain points, solutions, or data that would inform fitness coach strategy or decision-making",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Take action",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:15.801834",
+      "status": "reject",
+      "reason": "Generic motivational phrase with no specific data about fitness coach pain points, struggles, or business challenges. Search term alone doesn't constitute actionable intelligence about their actual problems.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The art of standing out",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:16.572950",
+      "status": "reject",
+      "reason": "Generic motivational content about \"standing out\" lacks specific, actionable intelligence about fitness coaches' actual pain points, systems, or solutions.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Treat your business like the gym",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-10T19:59:17.552872",
+      "status": "reject",
+      "reason": "Generic business advice (\"treat your business like the gym\") lacks specific insights into fitness coaches' actual pain points, systems, or scaling challenges—too metaphorical and not actionable for this niche.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 975,
-    "kept": 372,
-    "rejected": 602,
-    "last_scan": "2026-12-10T04:25:18.563595",
+    "scanned": 980,
+    "kept": 373,
+    "rejected": 606,
+    "last_scan": "2026-12-10T20:00:20.205305",
     "platforms": [
       "Reddit",
       "YouTube",
