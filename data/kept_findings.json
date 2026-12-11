@@ -1242,16 +1242,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Do You Know How Much Money Your New Followers Actually Make? Tracking Ad Spend For Coaches",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T08:23:55.417774",
-      "status": "keep",
-      "reason": "Contains specific intelligence about ad spend tracking and ROI metrics that online fitness coaches need to understand for scaling their coaching business profitably.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "The 6-by-2 Method for Black Friday Ads: Fitness Business Offer \\u0026 Launch Strategy",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1618,6 +1608,16 @@
       "time": "2026-12-10T04:25:25.800640",
       "status": "keep",
       "reason": "Direct reference to Charlie Johnson (known fitness business coach) with focus on sales psychology and client acquisition—core intelligence for online fitness coaches building their business",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The One Client That Brings Two: How to Build a Referral Flywheel in Your Fitness Business",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-11T10:06:19.786899",
+      "status": "keep",
+      "reason": "Contains actionable referral strategy intelligence directly applicable to online fitness coaches building their business, from a recognized fitness business coach in the target category.",
       "track": "competitor"
     },
     {
@@ -2465,15 +2465,15 @@
     "niche_kept": 373,
     "niche_rejected": 606,
     "niche_scanned": 980,
-    "comp_kept": 262,
-    "comp_rejected": 1411,
-    "comp_scanned": 1687,
+    "comp_kept": 263,
+    "comp_rejected": 1418,
+    "comp_scanned": 1695,
     "busi_kept": 369,
     "busi_rejected": 1096,
     "busi_scanned": 1469,
-    "last_scan": "2026-12-10T20:02:28.272244",
-    "total_kept": 1004,
-    "total_rejected": 3113,
+    "last_scan": "2026-12-11T10:08:25.104416",
+    "total_kept": 1005,
+    "total_rejected": 3120,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
