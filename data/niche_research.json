@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Have Confidence as a Coach",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-18T23:27:25.000098",
-      "status": "reject",
-      "reason": "Generic confidence advice lacks specific insight into fitness coaches' actual pain points like client acquisition strategies, pricing models, marketing tactics, or systems scaling—does not address their core business challenges.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Manage Online Coaching Clients Like a Pro (Onboarding, Retention \\u0026 Communication)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T01:26:25.685254",
-      "status": "keep",
-      "reason": "Directly addresses three critical pain points for online fitness coaches: client onboarding systems, retention strategies, and communication protocols—core operational challenges that impact revenue and scalability.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Train Clients Online | 5 Steps to Becoming an Online Fitness Coach",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-19T06:19:11.567473",
-      "status": "reject",
-      "reason": "Generic how-to content lacks specific insight into coaches' actual pain points, struggles, or business challenges; focuses on training methodology rather than business problems like client acquisition barriers, retention, pricing strategy, or scaling systems.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Start an LLC",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-19T06:19:12.511678",
-      "status": "reject",
-      "reason": "Generic LLC formation advice lacks specificity to fitness coaches' actual pain points; does not address client acquisition strategies, marketing tactics, or fitness coaching business models.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Track Income Expenses",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-19T06:19:13.546861",
-      "status": "reject",
-      "reason": "Generic search term with no data about actual pain points, struggles, or solutions—lacks specific intelligence about fitness coaches' problems or needs.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Business model and goals",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T14:36:59.672851",
-      "status": "reject",
-      "reason": "Generic search term without documented findings, pain points, or specific insights about fitness coaches' actual struggles",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Analyzing conversion issues",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T14:37:00.458313",
-      "status": "reject",
-      "reason": "Too vague and generic - contains no specific data about conversion issues, actual pain points, or actionable insights for fitness coaches",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Scaling and automation",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T14:37:01.526676",
-      "status": "keep",
-      "reason": "Directly addresses a core pain point for fitness coaches—scaling their business and reducing manual work, which relates to income growth, client management efficiency, and burnout prevention.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Increasing ad volume",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Generic search query lacks specific insights into actual pain points, struggles, or actionable business intelligence for online fitness coaches",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Online Coaching program that will make you over $750k + in 2027.",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:15.523223",
+      "status": "reject",
+      "reason": "Vague income promise without specific strategies, tactics, or pain point analysis. No actionable intelligence on client acquisition, marketing systems, or scaling methods that coaches actually need.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "If I Started Online Fitness Coaching in 2027, I'd Do This",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:16.572806",
+      "status": "reject",
+      "reason": "Content is speculative future-focused (\"in 2027\") rather than providing current, actionable strategies or real pain point data that coaches face today. No specific intelligence about client acquisition methods, systems, or scaling tactics.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why \\",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:17.366157",
+      "status": "reject",
+      "reason": "Generic search query with no insights into actual pain points, struggles, or solutions—lacks specificity needed for understanding coach problems deeply",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The whole plan in 5 steps",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:18.266750",
+      "status": "reject",
+      "reason": "Generic title with no specific content shown; lacks actionable intelligence about fitness coaches' actual pain points, strategies, or solutions without seeing the full text details.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How a DM ad works",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:19.080088",
+      "status": "reject",
+      "reason": "Generic ad mechanics explanation lacks specifics about fitness coaches' actual client acquisition pain points, conversion strategies, or results data",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Picking your niche",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:19.794910",
+      "status": "reject",
+      "reason": "Generic niche selection advice without specific data about fitness coaches' client acquisition challenges, conversion rates, or niche-specific struggles",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The $300 a month offer",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:20.644722",
+      "status": "reject",
+      "reason": "Generic pricing discussion without specific insights into how fitness coaches acquire clients, their actual conversion challenges, or systematic client acquisition strategies that address their real pain points.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "What I'd deliver for $300",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-12T19:15:21.501495",
+      "status": "reject",
+      "reason": "No specific intelligence provided; title lacks substance and content doesn't detail actual coach pain points, strategies, or solutions related to client acquisition or business challenges.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 987,
+    "scanned": 995,
     "kept": 373,
-    "rejected": 613,
-    "last_scan": "2026-12-12T03:36:08.171737",
+    "rejected": 621,
+    "last_scan": "2026-12-12T19:15:41.756743",
     "platforms": [
       "Reddit",
       "YouTube",

@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How One Recording Session Can Make 150 Ads",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:40.197489",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Most Eye Opening 20 Minutes Of Your Life | Chris Williamson x Alex Hormozi Motivation",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:40.356675",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Story of Sam Ovens.",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-16T01:02:53.285086",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You Can't Keep Winning Without Knowing Why",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-16T11:46:12.451912",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You're Not Paid To Click, You're Paid To Decide. (How To Use AI)",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-16T11:46:12.613978",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "an important message to young men with BIG goals",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-16T19:39:32.941269",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "My honest advice on how to raise your team’s bar",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-16T22:30:43.623347",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Introduction to advice",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2929,83 @@
       "status": "reject",
       "reason": "Search query alone with no actual content, insights, or strategies from Sam Ovens provided to evaluate for actionable business intelligence.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How I Went From $3.50/Hr to $1M/Month in My 20s (My Full Story)",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T19:16:49.797072",
+      "status": "keep",
+      "reason": "Direct case study from influential creator (Charlie Morgan) showing monetization progression and scaling strategies applicable to coaching business model and audience education content.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Introduction",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:53.272799",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons provides no actionable intelligence or strategic value.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Starting a business",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:54.547957",
+      "status": "reject",
+      "reason": "No actual content provided, only a search query for Dan Martell with generic title; lacks specific insights, strategies, or actionable business intelligence",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Creating customer experiences",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:55.215593",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or strategies provided to evaluate for actionable business intelligence",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Validating business ideas",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:56.050231",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Dan Martell provided—no specific, actionable intelligence present.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Early customer acquisition",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:56.751076",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Dan Martell provides no actionable intelligence for business strategy or content creation.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Pricing strategies",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T19:16:58.952644",
+      "status": "reject",
+      "reason": "Search query alone without actual content, strategy details, or insights from Dan Martell—cannot assess business value without substantive information.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1488,
-    "kept": 370,
-    "rejected": 1114,
-    "last_scan": "2026-12-12T03:38:33.620764",
+    "scanned": 1495,
+    "kept": 371,
+    "rejected": 1120,
+    "last_scan": "2026-12-12T19:17:56.334668",
     "platforms": [
       "YouTube",
       "Google",

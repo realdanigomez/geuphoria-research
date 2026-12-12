@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Manage Online Coaching Clients Like a Pro (Onboarding, Retention \\u0026 Communication)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T01:26:25.685254",
-      "status": "keep",
-      "reason": "Directly addresses three critical pain points for online fitness coaches: client onboarding systems, retention strategies, and communication protocols—core operational challenges that impact revenue and scalability.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Scaling and automation",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-19T14:37:01.526676",
-      "status": "keep",
-      "reason": "Directly addresses a core pain point for fitness coaches—scaling their business and reducing manual work, which relates to income growth, client management efficiency, and burnout prevention.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "6 Habits That Keep Online Fitness Coaches Broke",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -1582,36 +1562,6 @@
     },
     {
       "source": "YouTube",
-      "title": "How One Recording Session Can Make 150 Ads",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:40.197489",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Most Eye Opening 20 Minutes Of Your Life | Chris Williamson x Alex Hormozi Motivation",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:40.356675",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "My honest advice on how to raise your team’s bar",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-16T22:30:43.623347",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Your Hiring Pipeline Breaks at One Step, Here's How to Find It",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2359,21 +2309,31 @@
       "status": "keep",
       "reason": "Classic founder journey narrative showing revenue scaling trajectory and business milestones; relevant for understanding entrepreneurial progression models and potential case study for creator economy content strategy",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How I Went From $3.50/Hr to $1M/Month in My 20s (My Full Story)",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T19:16:49.797072",
+      "status": "keep",
+      "reason": "Direct case study from influential creator (Charlie Morgan) showing monetization progression and scaling strategies applicable to coaching business model and audience education content.",
+      "track": "business"
     }
   ],
   "stats": {
     "niche_kept": 373,
-    "niche_rejected": 613,
-    "niche_scanned": 987,
+    "niche_rejected": 621,
+    "niche_scanned": 995,
     "comp_kept": 263,
     "comp_rejected": 1423,
     "comp_scanned": 1700,
-    "busi_kept": 370,
-    "busi_rejected": 1114,
-    "busi_scanned": 1488,
-    "last_scan": "2026-12-12T03:38:33.624130",
-    "total_kept": 1006,
-    "total_rejected": 3150,
+    "busi_kept": 371,
+    "busi_rejected": 1120,
+    "busi_scanned": 1495,
+    "last_scan": "2026-12-12T19:17:56.337856",
+    "total_kept": 1007,
+    "total_rejected": 3164,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
