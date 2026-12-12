@@ -2,56 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The 6-by-2 Method for Black Friday Ads: Fitness Business Offer \\u0026 Launch Strategy",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:47.423413",
-      "status": "keep",
-      "reason": "Directly relevant to fitness business coaching; Charlie Johnson is a named fitness business mentor, and the finding specifically addresses Black Friday ad strategy and launch tactics that online fitness coaches use to build their business.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Black Friday funnel overview",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:48.607206",
-      "status": "keep",
-      "reason": "Charlie Johnson Fitness is a known fitness business coach who teaches online coaches how to build their businesses; this search indicates potential funnel strategy insights during a high-conversion period (Black Friday) that could reveal offer structure, positioning, and customer acquisition tactics.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Phase two follow-up",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:49.504304",
-      "status": "reject",
-      "reason": "Search query alone without actual findings, content, strategy details, offers, or positioning information about Charlie Johnson or his business coaching approach.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Traffic sources and split testing",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:50.254669",
-      "status": "reject",
-      "reason": "Search query alone without results, insights, or specific competitive intelligence about Charlie Johnson's traffic sources, split testing strategies, or business model.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Shout out pages and branding",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:51.121728",
-      "status": "reject",
-      "reason": "Search term only, no actual content or intelligence about Charlie Johnson's strategy, offers, positioning, or business methods included.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Email list mistakes",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2949,63 @@
       "status": "reject",
       "reason": "No specific intelligence provided. Finding only mentions a search query without actual content, strategy details, offers, or positioning information from Charlie Johnson or comparable coaches.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The foundation of success",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-12T03:36:12.340087",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about the competitor or their business approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Growth through discipline",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-12T03:36:13.133258",
+      "status": "reject",
+      "reason": "Search query alone without actual content, strategy, offers, or positioning details from Bedros Keuilian provides no actionable intelligence for building an online fitness coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Redefining happiness",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-12T03:36:13.983469",
+      "status": "reject",
+      "reason": "No specific intelligence provided. Finding only shows a search query name without any actual content, strategy, offers, or positioning details about Bedros Keuilian's business approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The importance of relationships",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-12T03:36:14.782239",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or fitness business coaching.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Finding your life's purpose",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-12T03:36:15.511209",
+      "status": "reject",
+      "reason": "Contains only a search query with no actual finding, content, strategy, or business intelligence about fitness coaching business builders",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1695,
+    "scanned": 1700,
     "kept": 263,
-    "rejected": 1418,
-    "last_scan": "2026-12-11T10:07:22.056190",
+    "rejected": 1423,
+    "last_scan": "2026-12-12T03:37:15.129603",
     "platforms": [
       "YouTube",
       "Google",

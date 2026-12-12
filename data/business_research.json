@@ -2,196 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Why “Scalable” Keeps You Broke",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-14T05:15:16.250732",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Personal Brand Vs. Company Brand",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-14T05:15:16.407732",
-      "status": "keep",
-      "reason": "Local score 3: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Inside the Vault Conference: How to Finally Dream Bigger with Dan Martell",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-14T05:15:21.855775",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The gap between laziness and ambition",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.065544",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "10 years of 12+ hour days",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.257119",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Work ethic is a habit you build tolerance for",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.425200",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Burnout is recovery: your work ethic is a muscle",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.601892",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Free AI marketing agency course",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.779715",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Building the muscle through repeated burnout",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:30.974493",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Put your core needs first so you can work",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-14T10:27:31.167949",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Best AI Strategies by Income Level: $35K, $100K, $1M+",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-14T19:35:53.201031",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Here's My FULL Exact Hiring System In 13 Minutes",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-14T19:35:53.373752",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You Might Be Too Smart To Get Rich, Here's How I Fix It",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-14T19:35:53.551812",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to build a life worth living",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-15T06:11:55.326091",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The 4-Step Loop To Get AI Doing Real Work",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-15T11:55:05.360312",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "If I Couldn't Stay Disciplined, I'd Study This for 1 Hour",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:39.557763",
-      "status": "keep",
-      "reason": "Local score 3: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You're Not Behind: My System for Outworking Everyone",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:39.735348",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You Can Have Everything You Want in 90 Days | Alex Hormozi Compilation",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:39.875461",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Answer to Organic Growth Is Disgusting Volume",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-15T22:58:40.044566",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How One Recording Session Can Make 150 Ads",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2809,203 @@
       "status": "reject",
       "reason": "Title is clickbait with no substantive content; search query alone provides no specific business insights, strategies, or actionable intelligence to analyze.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How I Went From £3.50/Hour to $1M/Month in My 20s (My Full Story)",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:19.587614",
+      "status": "keep",
+      "reason": "Classic founder journey narrative showing revenue scaling trajectory and business milestones; relevant for understanding entrepreneurial progression models and potential case study for creator economy content strategy",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Kid In The School Toilet",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:20.532642",
+      "status": "reject",
+      "reason": "Title suggests personal anecdote unrelated to business; search term indicates user may have been looking for Charlie Morgan content but this result does not appear to deliver business insights, strategies, or creator economy lessons.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Everyone Thought I'd Fail",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:21.273132",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific business insights provided; cannot evaluate relevance without substantive material.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Dropping Out Of University",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:22.211835",
+      "status": "reject",
+      "reason": "Search query alone without actual content, article, or insights from Charlie Morgan. No specific business lessons, strategies, or actionable intelligence present to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "3 Jobs At Once",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:23.067164",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons to extract; no substantive information provided to evaluate for actionable business strategy or creator economy value.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "3.50 An Hour",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:23.793566",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons provides no actionable intelligence for content creation or strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "My First Client",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:24.457227",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, context, or specific business insights provided to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "My First Office",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-12T03:37:25.250680",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, article, or insights provided. Cannot assess business value without substantive material to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Introduction to time hacks",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T03:37:28.778861",
+      "status": "reject",
+      "reason": "No actual content provided—only a title and search term without substantive business insights, strategies, or specific lessons that can inform content strategy or business decisions.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hack 1: Content consumption",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T03:37:29.463948",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Dan Martell - no actionable intelligence provided",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hack 2: Work-life integration",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T03:37:30.124330",
+      "status": "reject",
+      "reason": "Contains only a title and search term with no actual content, strategies, or insights from Dan Martell to analyze for business value.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hack 3: Family time",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-12T03:37:31.125067",
+      "status": "reject",
+      "reason": "No actual content provided—only a search query for Dan Martell with a vague title about family time. Without the actual article/insight, there's no specific, actionable business intelligence to evaluate.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "9 Things I Wish I Knew When I Was 20",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:34.557839",
+      "status": "reject",
+      "reason": "Title-only result with no actual content provided; cannot assess whether the article contains actionable business insights, strategies, or specific lessons from Sam Ovens without the full text.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Take personal responsibility",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:35.470795",
+      "status": "reject",
+      "reason": "Title alone provides no specific business insight; content appears to be a generic self-help concept rather than demonstrable business strategy, entrepreneurship lesson, or creator economy intelligence from Sam Ovens.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Business is solving problems",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:36.304625",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Sam Ovens; no specific business intelligence or actionable lessons provided.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Skip university",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:37.039994",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Sam Ovens; no specific actionable intelligence provided",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Go all in",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:37.770814",
+      "status": "reject",
+      "reason": "Search query alone provides no specific insights, strategies, or actionable intelligence—just a name reference without content substance.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Ignore others' opinions",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:38.569138",
+      "status": "reject",
+      "reason": "Search term alone without actual content, quotes, or specific insights from Sam Ovens; no actionable business strategy or lesson provided to extract",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Cash flow and long-term",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-12T03:37:39.287024",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or strategies from Sam Ovens provided to evaluate for actionable business intelligence.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1469,
-    "kept": 369,
-    "rejected": 1096,
-    "last_scan": "2026-12-11T10:08:25.100541",
+    "scanned": 1488,
+    "kept": 370,
+    "rejected": 1114,
+    "last_scan": "2026-12-12T03:38:33.620764",
     "platforms": [
       "YouTube",
       "Google",
