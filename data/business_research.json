@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Introduction to advice",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:50.511773",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Follow your passion",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:50.661176",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Never give up",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:50.810571",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Go harder when stuck",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:50.958126",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Listen to loved ones",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:51.102043",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Always have a plan",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T00:44:51.247684",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Your Hiring Pipeline Breaks at One Step, Here's How to Find It",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T16:36:10.835657",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why Your Second Location Will Make You Less Money, And What To Do Instead",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:21.535837",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Don't Post More Jobs Until You Fix This Step",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Search query alone without actual content, strategy details, or insights from Dan Martell—cannot assess business value without substantive information.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Roadmap to 10k a month",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:54.867199",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies present - no actionable intelligence to extract",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Vehicle and driver concept",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:55.479699",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or substantive business information provided to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Taking responsibility",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:56.207182",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons from Charlie Morgan - no actionable intelligence present",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Creating value through pain",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:56.932706",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons provides no actionable intelligence for content strategy or business decisions.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Identity over goals",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:57.726652",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific insights—no actionable intelligence present to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Skills, characteristics, beliefs",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:58.373341",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons—no actionable intelligence provided",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Developing necessary skills",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-13T08:05:59.121251",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business strategies from Charlie Morgan - no actionable intelligence present",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Marketing systems",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-13T08:06:02.398564",
+      "status": "reject",
+      "reason": "Search term alone without actual content, insights, or strategies from Dan Martell provided—no actionable intelligence to extract",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1495,
+    "scanned": 1503,
     "kept": 371,
-    "rejected": 1120,
-    "last_scan": "2026-12-12T19:17:56.334668",
+    "rejected": 1128,
+    "last_scan": "2026-12-13T08:06:59.924945",
     "platforms": [
       "YouTube",
       "Google",

@@ -1562,16 +1562,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Your Hiring Pipeline Breaks at One Step, Here's How to Find It",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T16:36:10.835657",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Monk-like discipline",
       "text": "Search: Sam Ovens",
       "url": "",
@@ -2329,11 +2319,11 @@
     "comp_rejected": 1423,
     "comp_scanned": 1700,
     "busi_kept": 371,
-    "busi_rejected": 1120,
-    "busi_scanned": 1495,
-    "last_scan": "2026-12-12T19:17:56.337856",
+    "busi_rejected": 1128,
+    "busi_scanned": 1503,
+    "last_scan": "2026-12-13T08:06:59.927638",
     "total_kept": 1007,
-    "total_rejected": 3164,
+    "total_rejected": 3172,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
