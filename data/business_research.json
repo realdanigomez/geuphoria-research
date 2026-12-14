@@ -2,116 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Don't Post More Jobs Until You Fix This Step",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:21.686325",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "20 Things I Quit to Simplify My Life",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:21.835289",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Work and Life",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:21.983456",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Eating",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:22.155125",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Caring",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-17T19:02:22.301981",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Monk-like discipline",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.122142",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Success and willpower",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.255798",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Discipline vs motivation",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.393868",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Developing self-discipline",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.536876",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Sacrifice for victory",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.690047",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Channeling energy",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-17T21:25:09.834634",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Focus and the business grid",
       "text": "Search: Sam Ovens",
       "url": "",
@@ -2999,13 +2889,123 @@
       "status": "reject",
       "reason": "Search term alone without actual content, insights, or strategies from Dan Martell provided—no actionable intelligence to extract",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The $30 Million Funnel Charlie Morgan Doesn't Want You To See",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:15.966217",
+      "status": "reject",
+      "reason": "Title is clickbait with no actual content provided; search query alone doesn't demonstrate specific actionable business insights or strategies applicable to fitness coaching content.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "He exposed Hamza (sort of)",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:20.376004",
+      "status": "reject",
+      "reason": "Title and search query suggest gossip/drama content about Hamza rather than substantive business insights, strategies, or creator economy lessons from Charlie Morgan or other influential business thinkers.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Who is Charlie Morgan",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:21.230556",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or substantive information provided to evaluate relevance to business strategy or creator economy trends.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The free course",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:22.133655",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or specific business lessons provided; cannot evaluate relevance without the actual course material or Charlie Morgan's specific teachings",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The ladder",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:23.097454",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or insights to extract. No specific business strategy, framework, or intelligence present to inform content or strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Free, but not really",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:23.988737",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or insights from Charlie Morgan's work - no specific business intelligence or actionable strategies present.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "So who's paying?",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:28.270481",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, article, or specific business insights provided - cannot evaluate substantive value",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Lamborghini",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-14T00:01:29.033299",
+      "status": "reject",
+      "reason": "No actual content provided—only a search query with no insights, strategies, or specific business intelligence to extract or apply.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Waiting For 2027 To Change (Do This Instead)",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-14T00:01:32.706589",
+      "status": "reject",
+      "reason": "Title alone suggests motivational messaging without evidence of specific business strategy, framework, or actionable intelligence; would need actual content from Dan Martell to evaluate substantive business insights.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hack 4: Protecting downtime",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-14T00:01:33.896636",
+      "status": "reject",
+      "reason": "Title references a generic topic (\"Protecting downtime\") with no specific actionable insight shown. Search term alone (Dan Martell) doesn't confirm content contains actual business strategy or lessons—would need excerpt demonstrating concrete framework or principle applicable to fitness coaching business.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Hack 5: Strategic networking",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-14T00:01:34.670691",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Dan Martell provided—no actionable intelligence to extract.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1503,
+    "scanned": 1514,
     "kept": 371,
-    "rejected": 1128,
-    "last_scan": "2026-12-13T08:06:59.924945",
+    "rejected": 1139,
+    "last_scan": "2026-12-14T00:02:32.003585",
     "platforms": [
       "YouTube",
       "Google",
