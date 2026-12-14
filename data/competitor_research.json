@@ -2,36 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Launch urgency and scarcity",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:52.753881",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or specific intelligence about Charlie Johnson's strategy, offers, or positioning. No actionable business intelligence provided.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Start early marketing timing",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-09T19:00:53.574792",
-      "status": "reject",
-      "reason": "Search query alone provides no actionable intelligence about business strategy, content, offers, or positioning. Actual finding content needed to assess value.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Give Away Free Coaching to Win? The Counterintuitive Strategy That Builds Your Fitness Business",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-10T09:27:18.132072",
-      "status": "keep",
-      "reason": "Contains strategy insights from Charlie Johnson (established fitness business coach) on using free coaching as a client acquisition tactic for online fitness coaches",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Giveaways for free coaching",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2969,43 @@
       "status": "keep",
       "reason": "Direct analysis of Bedros Keuilian, a primary fitness business coach competitor, including his summit and positioning strategy for online fitness coaches",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Bedros Keuilian's Daily Routine",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-14T13:38:31.448430",
+      "status": "reject",
+      "reason": "No specific intelligence about business strategy, offers, positioning, or programs. Only a generic daily routine search result without substantive content about how he helps fitness coaches build their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Attract Leads Through Facebook Messenger to Your Fitness Business | Bedros Keuilian | Leads",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-14T13:38:32.314503",
+      "status": "keep",
+      "reason": "Bedros Keuilian is a primary fitness business coach; this appears to cover his lead generation strategy via Facebook Messenger, which is directly relevant competitor intelligence on client acquisition tactics for online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "FBBC Marketing Formula",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-14T13:38:33.158991",
+      "status": "reject",
+      "reason": "Finding mentions a search query but contains no actual content, strategy, offer details, or actionable intelligence about the marketing formula itself.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1701,
-    "kept": 264,
-    "rejected": 1423,
-    "last_scan": "2026-12-14T00:01:04.162758",
+    "scanned": 1704,
+    "kept": 265,
+    "rejected": 1425,
+    "last_scan": "2026-12-14T13:39:32.679408",
     "platforms": [
       "YouTube",
       "Google",
