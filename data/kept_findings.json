@@ -1192,36 +1192,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Personal Trainer Marketing Revealed by Bedros Keuilian and 7 Figure Sam Bakhtiar",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:16.405369",
-      "status": "keep",
-      "reason": "Bedros Keuilian is a primary fitness business coach whose marketing strategies and positioning are directly relevant to understanding how online fitness coaches build their businesses; this resource likely contains specific tactics and offers from a recognized competitor in this space.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why Posting a CTA Story on Sunday Books You a Week of Sales Calls: Fitness Business Instagram Story",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-10T17:13:23.585995",
-      "status": "keep",
-      "reason": "Contains specific tactical intelligence about Instagram Story CTAs on Sundays as a sales conversion strategy for fitness coaches, directly applicable to business growth for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Only 3 Ways to Grow a Fitness Business: Acquire, Ascend, Resell",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:34.694177",
-      "status": "keep",
-      "reason": "Directly addresses business growth strategies (Acquire, Ascend, Resell) from Charlie Johnson, a recognized fitness business coach, providing core framework intelligence for scaling online coaching businesses.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Why Your DM Setter Might Be Costing You Sales: Instagram Lead Gen for Fitness Coaches",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1568,6 +1538,16 @@
       "time": "2026-12-15T11:09:05.392323",
       "status": "keep",
       "reason": "Brian Mark is a recognized fitness business coach who teaches client acquisition strategies; a masterclass on booking first clients is directly relevant intelligence for online fitness coaches building their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Exact Math to Grow From $30K to $50K in 3 Months: Fitness Business Referral Strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:18.726545",
+      "status": "keep",
+      "reason": "Contains specific strategy (referral-based growth) and concrete metrics ($30K to $50K in 3 months) from a known fitness business coach targeting online fitness coaches as clients.",
       "track": "competitor"
     },
     {
@@ -2295,15 +2275,15 @@
     "niche_kept": 374,
     "niche_rejected": 624,
     "niche_scanned": 999,
-    "comp_kept": 266,
-    "comp_rejected": 1430,
-    "comp_scanned": 1710,
+    "comp_kept": 267,
+    "comp_rejected": 1444,
+    "comp_scanned": 1725,
     "busi_kept": 371,
     "busi_rejected": 1140,
     "busi_scanned": 1515,
-    "last_scan": "2026-12-15T11:11:07.490179",
-    "total_kept": 1011,
-    "total_rejected": 3194,
+    "last_scan": "2026-12-16T05:11:25.616925",
+    "total_kept": 1012,
+    "total_rejected": 3208,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

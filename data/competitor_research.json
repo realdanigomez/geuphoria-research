@@ -2,156 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "High volume vs quality leads",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-10T09:27:24.497238",
-      "status": "reject",
-      "reason": "Search query alone without actual findings about Charlie Johnson's strategy, content, offers, or positioning provides no actionable competitive intelligence",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Personal Trainer Marketing Revealed by Bedros Keuilian and 7 Figure Sam Bakhtiar",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:16.405369",
-      "status": "keep",
-      "reason": "Bedros Keuilian is a primary fitness business coach whose marketing strategies and positioning are directly relevant to understanding how online fitness coaches build their businesses; this resource likely contains specific tactics and offers from a recognized competitor in this space.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Building Strong Men With Bedros",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:17.288393",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian's business model or coaching approach.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Bedros Keuilian - HIIT (High Intensity Interval Training)  | Ontario Fit Body Bootcamp (CA)",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:18.150995",
-      "status": "reject",
-      "reason": "This is a landing page for a local bootcamp service, not intelligence about Bedros Keuilian's business coaching strategies, programs, or positioning for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Personal Training Business, Online Fitness Coaching, and Attracting Clients",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:19.008362",
-      "status": "reject",
-      "reason": "Search query alone without actual content, strategy, offers, or positioning details from Bedros Keuilian makes this unsuitable for competitive intelligence analysis.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "1 on 1 Training With Bedros Keuilian | Todd Getz",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-10T17:13:19.919758",
-      "status": "reject",
-      "reason": "Contains only a page title and search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian's coaching business or approach.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why Posting a CTA Story on Sunday Books You a Week of Sales Calls: Fitness Business Instagram Story",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-10T17:13:23.585995",
-      "status": "keep",
-      "reason": "Contains specific tactical intelligence about Instagram Story CTAs on Sundays as a sales conversion strategy for fitness coaches, directly applicable to business growth for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Current booking and referral system",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-10T17:13:24.374324",
-      "status": "reject",
-      "reason": "Search query alone without actual content about Charlie Johnson's booking/referral system, strategy, or business model provides no actionable intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Shift From Broke to Millionaire Mindset in 43 Minutes",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-10T17:13:28.037695",
-      "status": "reject",
-      "reason": "Title is generic mindset content with no specific details about online fitness coaching business strategies, offers, or positioning. Search query alone doesn't confirm actual content relevance to fitness business coaching.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Only 3 Ways to Grow a Fitness Business: Acquire, Ascend, Resell",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:34.694177",
-      "status": "keep",
-      "reason": "Directly addresses business growth strategies (Acquire, Ascend, Resell) from Charlie Johnson, a recognized fitness business coach, providing core framework intelligence for scaling online coaching businesses.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Introduction to business growth metrics",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:35.491186",
-      "status": "reject",
-      "reason": "Search query alone provides no actual content, strategy, offers, or positioning intelligence about Charlie Johnson's business coaching approach or methods.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Three ways to grow business",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:36.272899",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or specific intelligence about business strategy, offers, or positioning from Charlie Johnson or similar fitness business coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Acquiring customers explained",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:37.120816",
-      "status": "reject",
-      "reason": "Search query alone without actual content, strategy, offers, or positioning details from Charlie Johnson's business model provides no actionable intelligence for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Ascending customers and ticket price",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:37.904083",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, data, or actionable intelligence about competitor strategy, offers, or positioning.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Resales and lifetime value",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-11T17:41:38.648073",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual intelligence about Charlie Johnson's strategy, content, offers, or positioning for fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Three growth pathways overview",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2849,163 @@
       "status": "reject",
       "reason": "No specific intelligence provided about business strategy, offers, positioning, or content. Only a generic title and search query without actual findings about how Brian Mark builds his coaching business.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How To Set Goals | EP. 220",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:10.876706",
+      "status": "reject",
+      "reason": "Finding references Bedros Keuilian but contains no actual intelligence about his strategies, offers, positioning, or business methods - only a search query without substantive content analysis.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why Your Current Goal Setting Isn't Working",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:11.753284",
+      "status": "reject",
+      "reason": "Finding mentions Bedros Keuilian but contains no actual intelligence about his strategies, offers, positioning, or content—only a search query with no results or analysis included.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Three Pillars of Effective Goal Setting",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:12.547043",
+      "status": "reject",
+      "reason": "Title describes generic goal-setting content with no specific business strategy, offers, positioning, or competitive intelligence about fitness business coaches or their methods.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Brian Tracy Method for Success",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:13.552318",
+      "status": "reject",
+      "reason": "Finding mentions Bedros Keuilian in search query but provides no actual content, strategy, offers, or positioning details about him or fitness business coaching—only a generic Brian Tracy success method title unrelated to fitness coaching.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Lessons From Personal Training Success",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:14.360120",
+      "status": "reject",
+      "reason": "No specific intelligence provided about Bedros Keuilian's strategy, content, offers, or positioning—only a search query without actual findings or actionable details.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Secret to Consistency Over Time",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-16T05:09:15.168358",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or fitness business coaching intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Exact Math to Grow From $30K to $50K in 3 Months: Fitness Business Referral Strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:18.726545",
+      "status": "keep",
+      "reason": "Contains specific strategy (referral-based growth) and concrete metrics ($30K to $50K in 3 months) from a known fitness business coach targeting online fitness coaches as clients.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Self-deception and reality gap",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:19.551463",
+      "status": "reject",
+      "reason": "Title and text don't describe actual content—no strategy, offer, positioning, or business intelligence provided about Charlie Johnson or fitness business coaching approaches",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Dubai's pretentious culture",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:20.277623",
+      "status": "reject",
+      "reason": "Search query mentions Charlie Johnson but finding is about Dubai's culture, not fitness business coaching strategy or intelligence",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Happiness from within",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:21.000202",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or actionable intelligence about fitness business coaching strategies, offers, or positioning",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Phone and mind-fucking",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:21.885525",
+      "status": "reject",
+      "reason": "Title appears to be clickbait/inflammatory content unrelated to fitness business coaching intelligence; no specific strategy, offer, positioning, or business model details provided for online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Call to action and wrap",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:22.666441",
+      "status": "reject",
+      "reason": "Search query alone contains no actionable intelligence about competitor strategy, content, offers, or positioning—would need actual content analysis from Charlie Johnson's materials to be valuable.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "YouTube growth strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:23.482555",
+      "status": "reject",
+      "reason": "Search query alone provides no actual strategy, content, offers, or positioning details—it's just a name search without substantive competitor intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Team management and feedback",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T05:09:24.344382",
+      "status": "reject",
+      "reason": "No specific intelligence provided about Charlie Johnson's strategies, offers, positioning, or business methods - only a search query without findings or details.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How To Overcome Any Sales Objection",
+      "text": "Search: Brian Mark fitness coaching",
+      "url": "",
+      "time": "2026-12-16T05:09:27.878613",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about fitness business coaches or their methods.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1710,
-    "kept": 266,
-    "rejected": 1430,
-    "last_scan": "2026-12-15T11:10:03.477867",
+    "scanned": 1725,
+    "kept": 267,
+    "rejected": 1444,
+    "last_scan": "2026-12-16T05:10:22.234642",
     "platforms": [
       "YouTube",
       "Google",
