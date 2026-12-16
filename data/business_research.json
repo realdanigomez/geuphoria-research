@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Sell Better than 99% Of People (4 HOUR ULTIMATE GUIDE)",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-18T11:34:45.025052",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Step By Step How I'd Make $1,000,000 While Working 9-5",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-18T20:59:27.718004",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "it's time to finally expose Charlie Morgan",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-18T20:59:27.867390",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why most people fail",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-18T20:59:28.128610",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "What happens after failure",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-18T20:59:28.266868",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Creating problems",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-18T20:59:28.407866",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "You Don't Need Hundreds of Meetings To Grow Your Business",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Title alone doesn't provide actionable intelligence; actual content/insights from Alex Hormozi needed to evaluate business value",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to make 2027 the best year of your life",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-16T16:15:02.061915",
+      "status": "reject",
+      "reason": "Title is generic motivational content; no specific business insights, strategies, or actionable intelligence present. Dan Martell mention alone without substantive content doesn't qualify.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The common fear of change",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-16T16:15:05.654755",
+      "status": "reject",
+      "reason": "No actual content provided - only a search query for \"Sam Ovens\" without insights, strategies, or specific business lessons that could inform fitness coaching business strategy",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Defining base instincts",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-16T16:15:06.497668",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Sam Ovens; no actionable business intelligence provided to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Pushing through initial pain",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-16T16:15:07.344367",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies provided—no specific actionable intelligence to extract for business or content strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building consistent habits",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-16T16:15:08.158690",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Sam Ovens; no specific business intelligence or actionable lesson present",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Trigger action reward system",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-16T16:15:09.066007",
+      "status": "reject",
+      "reason": "Search term alone without actual content, context, or specific insights about trigger-action-reward systems or Sam Ovens' methodology that could inform business strategy or content creation.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1515,
+    "scanned": 1521,
     "kept": 371,
-    "rejected": 1140,
-    "last_scan": "2026-12-16T05:11:25.613466",
+    "rejected": 1146,
+    "last_scan": "2026-12-16T16:16:04.683326",
     "platforms": [
       "YouTube",
       "Google",
