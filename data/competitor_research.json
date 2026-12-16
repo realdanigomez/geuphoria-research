@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Training DM setter effectively",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-13T18:00:07.657066",
-      "status": "reject",
-      "reason": "The finding is about training volleyball setters, not about fitness business coaching. The search query mentions Charlie Johnson but the actual content doesn't discuss fitness coaching business strategies, programs, or positioning.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Implementing call booking questions",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-13T18:00:08.503567",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Charlie Johnson or fitness business coaching",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Search filters",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:16.745536",
-      "status": "reject",
-      "reason": "Search query alone without actual content, results, or intelligence about Bedros Keuilian's strategy, offers, or positioning provides no actionable insights.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Keyboard shortcuts",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:17.527963",
-      "status": "reject",
-      "reason": "Search query alone provides no actionable intelligence about competitor strategy, content, offers, or positioning; requires actual content/resource to analyze.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Playback",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:18.291600",
-      "status": "reject",
-      "reason": "Finding is only a search query with no actual content, analysis, or intelligence about Bedros Keuilian's strategy, offers, or positioning",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "General",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:18.909154",
-      "status": "reject",
-      "reason": "Search query alone without actual findings, content analysis, or competitive intelligence provided",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Subtitles and closed captions",
       "text": "Search: Bedros Keuilian online fitness",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Finding is incomplete and contains only a search query without any actual content, strategy, offers, or positioning information about competitors or their business approaches.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Sell the Vacation Not the Flight: 8-Week Summer Offer Strategy | Fitness Business Growth",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:43.326418",
+      "status": "keep",
+      "reason": "Contains specific 8-week seasonal offer strategy framework directly applicable to online fitness coaches' business model and pricing strategy",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Current approach and eight-week idea",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:44.144965",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Charlie Johnson's approach, strategy, offers, or positioning provides no actionable competitor intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why eight-week offer works",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:45.065774",
+      "status": "reject",
+      "reason": "Title promises offer strategy but finding contains no actual content, strategy details, or actionable intelligence about the eight-week offer structure or how it applies to fitness coaching businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Selling the end result",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:46.016269",
+      "status": "reject",
+      "reason": "No specific intelligence provided about business strategy, offers, positioning, or content—only a search query without findings or details about the competitor's actual approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Ocean Profile and AI targeting",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:46.889043",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, strategy, offers, or positioning details about Charlie Johnson or his business coaching approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Personal experience and closing",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:47.686231",
+      "status": "reject",
+      "reason": "Search query alone provides no specific intelligence about strategy, content, offers, or positioning—only indicates a person's name was searched without substantive findings documented.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1741,
-    "kept": 268,
-    "rejected": 1459,
-    "last_scan": "2026-12-16T16:14:54.957557",
+    "scanned": 1747,
+    "kept": 269,
+    "rejected": 1464,
+    "last_scan": "2026-12-16T23:11:44.497743",
     "platforms": [
       "YouTube",
       "Google",

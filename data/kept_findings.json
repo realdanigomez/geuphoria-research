@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How To Close More Deals As An Online Fitness Coach",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-23T07:17:48.876208",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition and sales conversion—a core pain point for online fitness coaches struggling to grow revenue and scale their business.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How I Actually Help Online Fitness Coaches in 2026 (The Blueprint)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-27T22:46:49.487467",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How personal trainers protect themselves from burnout and financial risk",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -1182,6 +1162,26 @@
     },
     {
       "source": "YouTube",
+      "title": "Is Burnout Real? Why I Cannot Take a Day Off as a Solo Entrepreneur",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:37.492914",
+      "status": "keep",
+      "reason": "Directly addresses burnout and inability to disconnect—a critical pain point for solo fitness coaches affecting sustainability, pricing power, and business scalability decisions.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why people tell me to take a day off",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:42.287584",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a critical pain point for fitness coaches affecting retention, mental health, and business sustainability; understanding burnout causes helps coaches implement systems to prevent it and maintain long-term viability.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "How to Build a Scalable Coaching Business That Can Be Sold: Personal Brand vs Systems \\u0026 High-Ticket",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1538,6 +1538,16 @@
       "time": "2026-12-16T16:13:43.813835",
       "status": "keep",
       "reason": "Direct mention of Charlie Johnson (known fitness business coach) with AI coaching strategy content - relevant competitor intelligence on coaching business tools and positioning",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Sell the Vacation Not the Flight: 8-Week Summer Offer Strategy | Fitness Business Growth",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-16T23:10:43.326418",
+      "status": "keep",
+      "reason": "Contains specific 8-week seasonal offer strategy framework directly applicable to online fitness coaches' business model and pricing strategy",
       "track": "competitor"
     },
     {
@@ -2252,18 +2262,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 375,
-    "niche_rejected": 625,
-    "niche_scanned": 1001,
-    "comp_kept": 268,
-    "comp_rejected": 1459,
-    "comp_scanned": 1741,
+    "niche_kept": 377,
+    "niche_rejected": 629,
+    "niche_scanned": 1007,
+    "comp_kept": 269,
+    "comp_rejected": 1464,
+    "comp_scanned": 1747,
     "busi_kept": 371,
     "busi_rejected": 1146,
     "busi_scanned": 1521,
-    "last_scan": "2026-12-16T16:16:04.688353",
-    "total_kept": 1014,
-    "total_rejected": 3230,
+    "last_scan": "2026-12-16T23:12:47.747212",
+    "total_kept": 1017,
+    "total_rejected": 3239,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How To Close More Deals As An Online Fitness Coach",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-23T07:17:48.876208",
-      "status": "keep",
-      "reason": "Directly addresses client acquisition and sales conversion—a core pain point for online fitness coaches struggling to grow revenue and scale their business.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Online Fitness Coaching Consultation | What You Should Do",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-24T13:59:25.633379",
-      "status": "reject",
-      "reason": "Generic consultation offer lacks specific insights into fitness coaches' actual pain points, struggles, or solutions; appears to be promotional content rather than research revealing their problems.",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Introduction",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-25T00:14:34.862056",
-      "status": "reject",
-      "reason": "Generic search term with no actual data, findings, or insights about fitness coaches' specific problems, behaviors, or solutions",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How I Actually Help Online Fitness Coaches in 2026 (The Blueprint)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-09-27T22:46:49.487467",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "I Asked My Clients What Actually Worked...Here Are the Top 10 Answers",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-28T15:44:34.553607",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Stacking Wins/Victories for Confidence",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-09-28T21:33:32.437552",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How I Built a $200K/Month Online Fitness Business at 23 (Full Blueprint)",
       "text": "Search: fitness coach getting clients",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "keep",
       "reason": "Directly addresses coach burnout, a critical pain point affecting retention, service quality, and business sustainability for online fitness coaches.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Is Burnout Real? Why I Cannot Take a Day Off as a Solo Entrepreneur",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:37.492914",
+      "status": "keep",
+      "reason": "Directly addresses burnout and inability to disconnect—a critical pain point for solo fitness coaches affecting sustainability, pricing power, and business scalability decisions.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Is burnout a real thing?",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:38.491342",
+      "status": "reject",
+      "reason": "Generic article title lacks specific insights into fitness coach burnout causes, solutions, or statistics; \"Is burnout a real thing?\" suggests introductory content rather than actionable intelligence for understanding coach pain points.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Burnout might be real for some people",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:39.481453",
+      "status": "reject",
+      "reason": "Generic title lacks specific insights into fitness coaches' burnout causes, symptoms, or solutions; vague framing suggests shallow content rather than deep intelligence on their actual pain points.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How I am feeling right now",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:40.279627",
+      "status": "reject",
+      "reason": "Generic emotional expression with no specific data about fitness coach burnout causes, solutions, or quantifiable insights to act on.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why I cannot put my dreams on the back burner",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:41.312520",
+      "status": "reject",
+      "reason": "Generic motivational content about personal dreams lacks specific, actionable intelligence about fitness coach business problems, pain points, or solutions. No concrete insights into their actual struggles with burnout, scaling, or client acquisition.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why people tell me to take a day off",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-16T23:09:42.287584",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a critical pain point for fitness coaches affecting retention, mental health, and business sustainability; understanding burnout causes helps coaches implement systems to prevent it and maintain long-term viability.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1001,
-    "kept": 375,
-    "rejected": 625,
-    "last_scan": "2026-12-16T16:13:36.617772",
+    "scanned": 1007,
+    "kept": 377,
+    "rejected": 629,
+    "last_scan": "2026-12-16T23:10:36.480197",
     "platforms": [
       "Reddit",
       "YouTube",
