@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "You Don't Need Hundreds of Meetings To Grow Your Business",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-18T20:59:31.328087",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You Don't Need Meetings To Grow Your Business",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-19T22:49:42.915176",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "LIVE - 🔴Every Day Live 10 am Church | [ 20 - 10 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-20T07:09:19.026678",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to make more money with AI (for every income level)",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-20T12:52:57.511226",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "One Word Creates 200M+ Views On My Content",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-20T12:52:57.670124",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Give me 16 mins, you'll never doomscroll again",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-20T21:14:36.276722",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "$100M CEO: Brutal Life Lessons I Wish I Knew Earlier",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-20T21:14:39.229391",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "STOP Living Life On Autopilot and BUILD The Life Of Your Dreams With THIS! Feat. Dan Martell",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2929,83 @@
       "status": "reject",
       "reason": "Search term alone without actual content, context, or specific insights about trigger-action-reward systems or Sam Ovens' methodology that could inform business strategy or content creation.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Making Money Isn't Hard. It's Misunderstood.",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:04.255034",
+      "status": "reject",
+      "reason": "Title alone lacks specifics; would need actual content/quotes from Hormozi to extract actionable business strategy or insights applicable to fitness coaching business model.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Alex Hormozi's \\",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:04.865628",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, context, or specific business insights provided to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Guinness World Record book launch funnel",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:05.561321",
+      "status": "reject",
+      "reason": "Search result title alone without actual content details; no specific funnel strategy, tactics, or insights provided to extract actionable business intelligence from.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Investigation and disclaimers",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:06.162195",
+      "status": "reject",
+      "reason": "Generic disclaimer/investigation page with no actual business insights, strategies, or content from Alex Hormozi himself",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why successful business owners buy basic advice",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:06.900050",
+      "status": "reject",
+      "reason": "Title alone suggests generic advice concept without specific actionable intelligence, strategy, or framework that would directly inform fitness coaching business model or content strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Turning paying customers into content",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:07.566293",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies provided—no actionable intelligence to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How Acquisition.com makes money",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-17T03:26:08.529986",
+      "status": "keep",
+      "reason": "Direct insight into Alex Hormozi's business model and monetization strategy - valuable for understanding creator economy, digital product scaling, and high-ticket coaching businesses relevant to fitness coaching content strategy.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1521,
-    "kept": 371,
-    "rejected": 1146,
-    "last_scan": "2026-12-16T23:12:47.743529",
+    "scanned": 1528,
+    "kept": 372,
+    "rejected": 1152,
+    "last_scan": "2026-12-17T03:27:11.317620",
     "platforms": [
       "YouTube",
       "Google",

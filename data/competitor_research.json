@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Subtitles and closed captions",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:19.681047",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or his business approach.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Spherical Videos",
       "text": "Search: Bedros Keuilian online fitness",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Search query alone provides no specific intelligence about strategy, content, offers, or positioning—only indicates a person's name was searched without substantive findings documented.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Posting Proof Content",
+      "text": "Search: Brian Mark fitness coaching",
+      "url": "",
+      "time": "2026-12-17T03:25:08.145236",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about Brian Mark's strategy, offers, or positioning does not constitute actionable competitor intelligence.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1747,
+    "scanned": 1748,
     "kept": 269,
-    "rejected": 1464,
-    "last_scan": "2026-12-16T23:11:44.497743",
+    "rejected": 1465,
+    "last_scan": "2026-12-17T03:26:02.623923",
     "platforms": [
       "YouTube",
       "Google",
