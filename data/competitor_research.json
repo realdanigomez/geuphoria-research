@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Spherical Videos",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-13T23:27:20.485183",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, intelligence, strategy, or information about Bedros Keuilian's business approach, offers, or positioning.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "How To Coach Your Clients Effectively | Svencast with Vince Del Monte 2/3",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-14T10:47:37.568763",
-      "status": "reject",
-      "reason": "This is a generic coaching skills episode without evidence of business-building content, strategy, offers, or positioning intelligence specific to online fitness coaches as a business audience.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Build a Scalable Coaching Business That Can Be Sold: Personal Brand vs Systems \\u0026 High-Ticket",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2979,33 @@
       "status": "reject",
       "reason": "Search query alone without actual content, findings, or intelligence about Brian Mark's strategy, offers, or positioning does not constitute actionable competitor intelligence.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Closer Framework For Writing High-Converting Scripts: Fitness Sales Copy For Logical Men",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-17T16:47:43.538803",
+      "status": "reject",
+      "reason": "Title suggests sales copy framework but finding lacks specific details about business strategy, positioning, or offers - only a generic framework mention without actionable competitor intelligence about how Charlie Johnson actually coaches online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Avoiding too much skin",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-17T16:47:44.324779",
+      "status": "reject",
+      "reason": "The finding contains only a title unrelated to the search query and no actual content about Charlie Johnson's business strategy, coaching methods, or offerings for fitness coaches.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1748,
+    "scanned": 1750,
     "kept": 269,
-    "rejected": 1465,
-    "last_scan": "2026-12-17T10:18:48.633255",
+    "rejected": 1467,
+    "last_scan": "2026-12-17T16:48:41.623621",
     "platforms": [
       "YouTube",
       "Google",
