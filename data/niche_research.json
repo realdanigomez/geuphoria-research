@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Discover How You Can Get Health Coaching Clients WITHOUT Social Media",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-10-03T14:32:48.621097",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How personal trainers protect themselves from burnout and financial risk",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-03T14:32:54.322180",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Strategic collaborations",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-10-04T12:42:22.926396",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The standard five-tool coaching setup",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:26.063838",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "There's a much simpler way",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:26.270549",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to professionalise your setup",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:26.464301",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "The five elements you need",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Generic wellness content about personal stress management; lacks specificity about fitness coach business challenges, client management, revenue, or scaling issues that directly impact their operations.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why Fitness Coaches Are Completely Burnt Out",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:32.849262",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a primary pain point for online fitness coaches. Understanding burnout drivers is essential for developing retention strategies, coaching systems, and content that helps coaches sustain their business long-term.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Curiosity, courses and investing in himself",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:33.652133",
+      "status": "reject",
+      "reason": "Generic motivational content about personal development lacks specific insights into fitness coaches' actual burnout causes, pain points, or actionable solutions for their business challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "10 months with JP",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:34.325531",
+      "status": "reject",
+      "reason": "Contains only a vague personal testimonial title without specific insights into fitness coach pain points, struggles, or actionable intelligence about their business challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "The one takeaway: give stuff for free",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:35.103433",
+      "status": "reject",
+      "reason": "Contains only generic advice about free content rather than specific insights into fitness coaches' burnout causes, manifestations, or solutions that could inform coaching business strategy.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "What Jordan saw that Oscar didn't",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:36.052015",
+      "status": "reject",
+      "reason": "Title is vague clickbait with no indication of specific burnout causes, solutions, or actionable insights for fitness coaches. Content appears to be a generic narrative rather than research on coach pain points.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "What if you don't have your own Jordan?",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-18T17:27:36.741757",
+      "status": "reject",
+      "reason": "discusses burnout metaphorically without specific insights into fitness coach burnout causes, solutions, or pain points; lacks actionable intelligence for the niche",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1011,
-    "kept": 378,
-    "rejected": 632,
-    "last_scan": "2026-12-18T11:58:04.250592",
+    "scanned": 1017,
+    "kept": 379,
+    "rejected": 637,
+    "last_scan": "2026-12-18T17:28:31.110780",
     "platforms": [
       "Reddit",
       "YouTube",
