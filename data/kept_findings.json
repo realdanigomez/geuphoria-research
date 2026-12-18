@@ -1192,16 +1192,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Build a Skill First, Then Use These 4 Types of Leverage: Fitness Business Scaling Blueprint",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T16:51:08.411023",
-      "status": "keep",
-      "reason": "Direct competitor intelligence on Charlie Johnson (fitness business coach) with specific scaling methodology framework that online fitness coaches can learn from or differentiate against",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "How To Scale Your Fitness Business With Content Funnels: AI Content Hacks For Coaches",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1548,6 +1538,16 @@
       "time": "2026-12-16T23:10:43.326418",
       "status": "keep",
       "reason": "Contains specific 8-week seasonal offer strategy framework directly applicable to online fitness coaches' business model and pricing strategy",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Pricing Strategy That Boosts Cash Collected Instantly: High-Ticket Sales and Scaling Tips",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T11:58:10.869057",
+      "status": "keep",
+      "reason": "Direct reference to Charlie Johnson, a known fitness business coach, with focus on high-ticket pricing and scaling strategies relevant to online fitness coaches building their business model.",
       "track": "competitor"
     },
     {
@@ -2273,17 +2273,17 @@
   ],
   "stats": {
     "niche_kept": 378,
-    "niche_rejected": 631,
-    "niche_scanned": 1010,
-    "comp_kept": 269,
-    "comp_rejected": 1474,
-    "comp_scanned": 1757,
+    "niche_rejected": 632,
+    "niche_scanned": 1011,
+    "comp_kept": 270,
+    "comp_rejected": 1475,
+    "comp_scanned": 1759,
     "busi_kept": 372,
     "busi_rejected": 1152,
     "busi_scanned": 1528,
-    "last_scan": "2026-12-18T05:46:58.440273",
-    "total_kept": 1019,
-    "total_rejected": 3257,
+    "last_scan": "2026-12-18T12:00:11.619526",
+    "total_kept": 1020,
+    "total_rejected": 3259,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
