@@ -2,56 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Instagram account security setup",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:31.172382",
-      "status": "reject",
-      "reason": "Search query alone without actual account content, strategy details, offers, or business intelligence provides no actionable competitor information",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "GPS spoofing for setters",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:32.196714",
-      "status": "reject",
-      "reason": "The finding describes GPS spoofing technology, which is unrelated to fitness business coaching strategies, offers, or positioning. The search query mentions Charlie Johnson but the actual content does not address fitness coaching business intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Managing setter logins and locations",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:33.014604",
-      "status": "reject",
-      "reason": "The finding is about technical setter login management, not about Charlie Johnson's fitness business coaching strategy, offers, or positioning. No actionable competitor intelligence is present.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Preventing account location issues",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:33.782639",
-      "status": "reject",
-      "reason": "Search query alone with no actual content, strategy, offers, or positioning information about Charlie Johnson or fitness business coaching provided.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Handling setter misreporting numbers",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:34.623850",
-      "status": "reject",
-      "reason": "Search query alone without actual content or findings about Charlie Johnson's business strategy, offers, or coaching methods provides no actionable intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Firing and replacing underperforming setters",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2949,63 @@
       "status": "reject",
       "reason": "Search query alone without actual case study content, proof details, or specific business strategy/positioning information provides no actionable intelligence.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Better Known Is Better Than Best: YouTube VSL Flywheel for 86 Sales Calls | Fitness Business Scaling",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T21:17:12.958964",
+      "status": "keep",
+      "reason": "Direct intelligence on Charlie Johnson's YouTube VSL strategy and sales funnel mechanics for fitness business scaling - specific tactical approach used by established fitness business coach to generate qualified leads.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Traffic beats coaching expertise",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T21:17:13.769123",
+      "status": "reject",
+      "reason": "Title alone provides no specific intelligence about strategy, content, offers, or positioning. Search query without actual findings or analysis about Charlie Johnson's business methods is not actionable.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Shifting focus to coaching business",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T21:17:14.452702",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about business strategies, offers, or positioning from Charlie Johnson or competitors.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Proof of promises with clients",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T21:17:15.158319",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, findings, or intelligence about Charlie Johnson's strategy, offers, positioning, or business model provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Authority through client results",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-18T21:17:15.929950",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, strategy details, offers, or positioning information from Charlie Johnson's program or approach",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1767,
-    "kept": 271,
-    "rejected": 1482,
-    "last_scan": "2026-12-18T17:29:40.625067",
+    "scanned": 1772,
+    "kept": 272,
+    "rejected": 1486,
+    "last_scan": "2026-12-18T21:18:13.011188",
     "platforms": [
       "YouTube",
       "Google",
