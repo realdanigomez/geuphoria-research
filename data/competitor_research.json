@@ -2,126 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "High-ticket annual coaching offer",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:03.778907",
-      "status": "reject",
-      "reason": "Search query alone without actual content about Charlie Johnson's offer, strategy, positioning, or business model provides no actionable intelligence",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Delegating and mental bandwidth",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:04.666777",
-      "status": "reject",
-      "reason": "Search query alone without actual content, strategy, offers, or positioning details about Charlie Johnson's business coaching approach provides no actionable intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Love and loathe list",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:05.490382",
-      "status": "reject",
-      "reason": "Search query alone without actual findings, content analysis, or specific intelligence about Charlie Johnson's strategy, offers, or positioning",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Being effective not busy",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:06.360003",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or intelligence about Charlie Johnson's strategy, offers, or business approach provides no actionable information for competitive analysis.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "PEOPLE BUY COACHES NOT COACHING",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T00:43:39.180227",
-      "status": "reject",
-      "reason": "Title alone lacks specific intelligence about business strategy, offers, or positioning; would need actual content from Vince Del Monte's material to extract actionable competitor insights",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Search filters",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:16.150923",
-      "status": "reject",
-      "reason": "Search query alone provides no actionable intelligence about competitor strategy, content, offers, or positioning—only confirms a name exists.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Keyboard shortcuts",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:17.002721",
-      "status": "reject",
-      "reason": "Search query alone with no content, strategy, offer details, or business intelligence about how Vince Del Monte builds his coaching business",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Playback",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:17.753498",
-      "status": "reject",
-      "reason": "Search term alone provides no actionable intelligence about competitor strategy, content, offers, or positioning without actual findings or analysis included.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "General",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:18.553149",
-      "status": "reject",
-      "reason": "Search query alone provides no specific intelligence about strategy, content, offers, or positioning of fitness business coaches or their programs",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Subtitles and closed captions",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:19.440279",
-      "status": "reject",
-      "reason": "Search query alone provides no actionable intelligence about business strategies, offers, positioning, or content—just a name without any substantive information about coaching programs or business methods.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Spherical Videos",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-16T17:54:20.324715",
-      "status": "reject",
-      "reason": "Search query alone provides no specific intelligence about business strategy, offers, positioning, or coaching programs - just a name search with no substantive content included.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "How an AI Chatbot Replaced My Sales Team: The Paid Ad System That Prints $1,000/Day",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-16T17:54:26.627773",
-      "status": "reject",
-      "reason": "Generic AI sales automation content without specific intelligence about fitness business coaching strategies, offers, or positioning relevant to online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Content to paid ads system",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2879,133 @@
       "status": "reject",
       "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or fitness business coaching.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "LEG PRESS 3 SETS OF 20 *DROP SET ON LAST SET",
+      "text": "Search: Vince Del Monte fitness coach",
+      "url": "",
+      "time": "2026-12-19T19:43:48.144508",
+      "status": "reject",
+      "reason": "This is a workout program (leg press exercise) with no business strategy, coaching methodology, offer structure, or positioning intelligence relevant to how fitness coaches build their businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "CABLE ROWS 3 SETS OF 20 *DROP SET ON LAST SET",
+      "text": "Search: Vince Del Monte fitness coach",
+      "url": "",
+      "time": "2026-12-19T19:43:48.828354",
+      "status": "reject",
+      "reason": "Contains only a generic exercise tutorial with no business strategy, positioning, offers, or intelligence about how fitness coaches build their businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "PUSH-UPS 3 SETS OF 20 *DROP SET ON LAST SET",
+      "text": "Search: Vince Del Monte fitness coach",
+      "url": "",
+      "time": "2026-12-19T19:43:49.450964",
+      "status": "reject",
+      "reason": "This is a workout exercise post, not competitive intelligence about fitness business coaches or their strategies for building online coaching businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "| The Bedros Keuilian Show",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T19:43:52.831762",
+      "status": "keep",
+      "reason": "Bedros Keuilian is a prominent fitness business coach who teaches online coaches how to build their coaching business; this search result would likely contain strategy, positioning, and business-building insights specific to online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "I Told This Coach He'll Hit 100K By July: Fitness Coach Action Plan",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:43:56.276551",
+      "status": "keep",
+      "reason": "Direct case study of a fitness business coach (Charlie Johnson) with specific revenue milestone ($100K by July), likely containing actionable strategies and positioning tactics for online fitness coaches to scale their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Reach 100K monthly potential",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:43:57.015649",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Charlie Johnson's strategy, offers, or positioning that would be actionable for online fitness coaches building their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Front end aggression and trial rules",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:43:57.918722",
+      "status": "reject",
+      "reason": "Title suggests tactical content about sales/marketing approach, but no actual intelligence provided about strategy, positioning, offers, or business-building methods - just a search query without substantive findings.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Track ads cost per follower",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:43:58.745404",
+      "status": "reject",
+      "reason": "Search query alone provides no actual intelligence about offers, positioning, strategy, or content—only indicates someone searched for a name without capturing what was found or learned about their business model.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Testing budget two grand",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:43:59.756499",
+      "status": "reject",
+      "reason": "No specific intelligence provided. Finding only shows a search term was performed with a $2k budget allocation, but contains no actual data, strategy, content, offers, or positioning details about Charlie Johnson or any fitness business coaching methodology.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Leave ads under pound follower",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:44:00.401024",
+      "status": "reject",
+      "reason": "Search query alone provides no specific intelligence about strategy, content, offers, or positioning of fitness business coaches. Contains no actual data or findings to analyze.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Check audience quality",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:44:01.165592",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning intelligence about Charlie Johnson or fitness business coaching.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Tweak ad settings quickly",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-19T19:44:01.893421",
+      "status": "reject",
+      "reason": "Search query alone without results, content, or specific intelligence about Charlie Johnson's strategy, offers, or positioning provides no actionable competitor insights.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1778,
-    "kept": 273,
-    "rejected": 1491,
-    "last_scan": "2026-12-19T16:02:01.097574",
+    "scanned": 1790,
+    "kept": 275,
+    "rejected": 1501,
+    "last_scan": "2026-12-19T19:44:58.678521",
     "platforms": [
       "YouTube",
       "Google",
