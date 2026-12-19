@@ -1562,16 +1562,6 @@
     },
     {
       "source": "YouTube",
-      "title": "The Brutal Truths About Business From Alex \\u0026 Leila Hormozi",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-22T17:29:44.194652",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Turn a Book Into a Sales Funnel With These 3 Steps",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2289,11 +2279,11 @@
     "comp_rejected": 1486,
     "comp_scanned": 1772,
     "busi_kept": 372,
-    "busi_rejected": 1152,
-    "busi_scanned": 1528,
-    "last_scan": "2026-12-18T21:19:16.491249",
+    "busi_rejected": 1161,
+    "busi_scanned": 1537,
+    "last_scan": "2026-12-19T00:50:34.030263",
     "total_kept": 1023,
-    "total_rejected": 3275,
+    "total_rejected": 3284,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
