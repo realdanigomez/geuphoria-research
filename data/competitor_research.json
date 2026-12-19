@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Firing and replacing underperforming setters",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:35.449268",
-      "status": "reject",
-      "reason": "The finding describes volleyball coaching (setters) and lacks any content about fitness business coaching, strategy, or offers for online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Safe daily DM limits",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-14T21:05:36.515009",
-      "status": "reject",
-      "reason": "No specific intelligence about business strategy, offers, positioning, or coaching programs. Only a search query title with no substantive content about how Charlie Johnson helps fitness coaches build their business.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Don't Pitch Four Offers: Simplify Your Coaching Sales to Scale from 100k to 200k",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:00.575393",
-      "status": "keep",
-      "reason": "Direct intelligence from established fitness business coach (Charlie Johnson) on sales strategy and scaling tactics specifically applicable to online coaching business revenue growth",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Pitching multiple offers strategy",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:01.418982",
-      "status": "reject",
-      "reason": "Search query alone without actual content about Charlie Johnson's pitching strategy, offers, or business approach provides no actionable intelligence about his methods or positioning.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "High and low tier offers",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:02.258616",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or specifics about offers, strategy, or positioning provides no actionable intelligence about competitor offerings or business model.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Misha's coaching and fangirls",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:03.019016",
-      "status": "reject",
-      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Charlie Johnson or fitness business coaching.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "High-ticket annual coaching offer",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Search query alone without actual findings, content, strategy details, offers, or positioning information from Charlie Johnson's program or approach",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Get Jacked and Make a Lot of Money - The Bedros Keuilian Show E003",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:00:57.397063",
+      "status": "keep",
+      "reason": "Bedros Keuilian is a prominent fitness business coach who teaches online coaches how to build profitable businesses; this episode likely contains strategy, positioning, or offer insights applicable to fitness coaching businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Redefining success",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:00:58.179300",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Bedros Keuilian's strategy, offers, or positioning that would be actionable for online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Success versus happiness",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:00:58.976596",
+      "status": "reject",
+      "reason": "Finding mentions Bedros Keuilian but contains no actual intelligence about his strategy, offers, positioning, or business model—only a generic article title about success versus happiness with no substantive content to analyze.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Physical and mental health",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:00:59.718892",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about Bedros Keuilian's strategy, offers, positioning, or business model",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Entrepreneurship and growth",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:01:00.487461",
+      "status": "reject",
+      "reason": "Search query alone provides no actual intelligence about Bedros Keuilian's strategy, content, offers, or positioning—only confirmation he exists as a search term.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Relationships and family",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:01:01.249097",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or fitness business coaching.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1772,
-    "kept": 272,
-    "rejected": 1486,
-    "last_scan": "2026-12-19T11:29:30.894373",
+    "scanned": 1778,
+    "kept": 273,
+    "rejected": 1491,
+    "last_scan": "2026-12-19T16:02:01.097574",
     "platforms": [
       "YouTube",
       "Google",

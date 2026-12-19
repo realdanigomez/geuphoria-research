@@ -1192,16 +1192,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Don't Pitch Four Offers: Simplify Your Coaching Sales to Scale from 100k to 200k",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-15T20:48:00.575393",
-      "status": "keep",
-      "reason": "Direct intelligence from established fitness business coach (Charlie Johnson) on sales strategy and scaling tactics specifically applicable to online coaching business revenue growth",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Gym business model challenges",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1558,6 +1548,16 @@
       "time": "2026-12-18T21:17:12.958964",
       "status": "keep",
       "reason": "Direct intelligence on Charlie Johnson's YouTube VSL strategy and sales funnel mechanics for fitness business scaling - specific tactical approach used by established fitness business coach to generate qualified leads.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Get Jacked and Make a Lot of Money - The Bedros Keuilian Show E003",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-19T16:00:57.397063",
+      "status": "keep",
+      "reason": "Bedros Keuilian is a prominent fitness business coach who teaches online coaches how to build profitable businesses; this episode likely contains strategy, positioning, or offer insights applicable to fitness coaching businesses.",
       "track": "competitor"
     },
     {
@@ -2275,15 +2275,15 @@
     "niche_kept": 379,
     "niche_rejected": 637,
     "niche_scanned": 1017,
-    "comp_kept": 272,
-    "comp_rejected": 1486,
-    "comp_scanned": 1772,
+    "comp_kept": 273,
+    "comp_rejected": 1491,
+    "comp_scanned": 1778,
     "busi_kept": 372,
     "busi_rejected": 1161,
     "busi_scanned": 1537,
-    "last_scan": "2026-12-19T11:30:34.136001",
-    "total_kept": 1023,
-    "total_rejected": 3284,
+    "last_scan": "2026-12-19T16:03:04.552873",
+    "total_kept": 1024,
+    "total_rejected": 3289,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
