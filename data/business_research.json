@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "If You Want to 10X Your Business, Copy This Strategy",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-22T20:45:14.754644",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Turn a Book Into a Sales Funnel With These 3 Steps",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-22T20:45:14.898204",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How I Sold 20,000 Books in One Week",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-22T23:54:25.017865",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How To \\",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-23T08:46:59.709517",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "This Office Setup Grew My Agency To $195k/mo (How I Optimised It)",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-10-23T08:46:59.862219",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "LIVE - 🔴Friday Fasting Prayer | [ 23 - 10 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-23T08:47:07.164256",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "LIVE - 🔴 Picture Quiz | evening 7 pm [ 22-10-2026 ] #Live |  Br.Sam Ovens",
       "text": "Search: Sam Ovens",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Search query alone without actual content, insights, or specific business lessons provides no actionable intelligence for content strategy",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Millionaire Mindset",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:42.144949",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business strategies from Charlie Morgan cannot provide actionable intelligence for content creation.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Vehicle and Driver",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:42.824447",
+      "status": "reject",
+      "reason": "Search query alone without actual content, articles, or insights from Charlie Morgan - no specific business intelligence, strategies, or actionable lessons present",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Responsibility in Business",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:43.324316",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific business insights to extract actionable intelligence from.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Principles of Value",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:43.952788",
+      "status": "reject",
+      "reason": "Search query alone without actual content, principles, or actionable insights from Charlie Morgan to evaluate for business strategy or creator economy relevance.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Market Flow",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:44.500496",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or insights to analyze—no specific business intelligence present.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Solving Painful Problems",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-20T01:41:45.101768",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific business insights provided; no substantive material to evaluate for actionable intelligence.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1537,
+    "scanned": 1543,
     "kept": 372,
-    "rejected": 1161,
-    "last_scan": "2026-12-19T22:47:51.496514",
+    "rejected": 1167,
+    "last_scan": "2026-12-20T01:42:45.028228",
     "platforms": [
       "YouTube",
       "Google",

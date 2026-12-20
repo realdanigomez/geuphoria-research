@@ -1582,16 +1582,6 @@
     },
     {
       "source": "YouTube",
-      "title": "How to Turn a Book Into a Sales Funnel With These 3 Steps",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-22T20:45:14.898204",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Do What You Want, No One Will Remember",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2299,11 +2289,11 @@
     "comp_rejected": 1501,
     "comp_scanned": 1790,
     "busi_kept": 372,
-    "busi_rejected": 1161,
-    "busi_scanned": 1537,
-    "last_scan": "2026-12-19T22:47:51.500456",
+    "busi_rejected": 1167,
+    "busi_scanned": 1543,
+    "last_scan": "2026-12-20T01:42:45.032134",
     "total_kept": 1026,
-    "total_rejected": 3299,
+    "total_rejected": 3305,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
