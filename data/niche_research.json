@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The five elements you need",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:26.644735",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Element 1",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "discusses burnout metaphorically without specific insights into fitness coach burnout causes, solutions, or pain points; lacks actionable intelligence for the niche",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Get Coaching Clients Before New Year's",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-20T14:02:24.456902",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition, a core pain point for fitness coaches, with seasonal timing intelligence that impacts their revenue planning and marketing strategy.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1017,
-    "kept": 379,
+    "scanned": 1018,
+    "kept": 380,
     "rejected": 637,
-    "last_scan": "2026-12-20T07:34:37.410349",
+    "last_scan": "2026-12-20T14:03:24.169624",
     "platforms": [
       "Reddit",
       "YouTube",

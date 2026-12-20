@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "LIVE - 🔴 Picture Quiz | evening 7 pm [ 22-10-2026 ] #Live |  Br.Sam Ovens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-23T08:47:07.300644",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Don't Build An AI Company, Do This Instead",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-23T21:52:26.351341",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Being Busy Isn't The Problem, This Is",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-23T21:52:26.555031",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Reason You're Always Busy And Still Stuck in Your Business",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T00:16:42.324593",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How do you get leads through content?",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:57.732586",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The most expensive I've learned",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:57.881616",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Building a business vs building a brand, which is more important?",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Search query alone without actual content, findings, or specific business insights provided; no substantive material to evaluate for actionable intelligence.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "You Get Rich By Not Focusing On Getting Rich",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-20T14:04:36.189501",
+      "status": "reject",
+      "reason": "Title alone suggests motivational platitude; without actual text content from Hormozi, cannot verify specific actionable strategies or business frameworks applicable to fitness coaching business model.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Single Skill You Need Before AI Will Work For You | Dan Martell",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-20T14:04:42.474677",
+      "status": "keep",
+      "reason": "Dan Martell is an influential business strategist and founder; content about pre-AI skills is directly relevant for coaching business operators needing to adapt their business model and content strategy in an AI-driven creator economy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Dan Martell: How Business Owners Start With AI",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-20T14:04:43.233029",
+      "status": "reject",
+      "reason": "Search result only contains a title and author name with no actual content, strategies, or insights to extract actionable business intelligence from.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "AI Agents, Security And Model Choice",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-20T14:04:43.975616",
+      "status": "reject",
+      "reason": "Search result for Dan Martell without actual content, quotes, or specific business insights about AI agents, security, or model selection that could inform fitness coaching business strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Litigation Risk And AI Chats",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-20T14:04:44.931956",
+      "status": "reject",
+      "reason": "Search result page with no actual content about Dan Martell's insights, litigation risk, or AI strategy—just a title with no substantive business intelligence to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Training Teams With AI Playbooks",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-20T14:04:45.869003",
+      "status": "reject",
+      "reason": "Search result lacks actual content about AI playbooks or Dan Martell's insights; mere title and search term without substantive business strategy, framework, or actionable intelligence provided.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1543,
-    "kept": 372,
-    "rejected": 1167,
-    "last_scan": "2026-12-20T07:36:44.551941",
+    "scanned": 1549,
+    "kept": 373,
+    "rejected": 1172,
+    "last_scan": "2026-12-20T14:05:43.133840",
     "platforms": [
       "YouTube",
       "Google",
