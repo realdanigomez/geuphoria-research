@@ -1202,36 +1202,6 @@
     },
     {
       "source": "YouTube",
-      "title": "21-Year-Old Coach Making 200K a Month: Fitness Pricing and Mindset Strategy",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-17T19:16:52.612364",
-      "status": "keep",
-      "reason": "Local score 2: competitor strategy markers",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Pricing and target audience",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-17T19:16:52.789344",
-      "status": "keep",
-      "reason": "Local score 2: competitor strategy markers",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Age up content approach",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-17T19:16:53.156467",
-      "status": "keep",
-      "reason": "Local score 2: competitor strategy markers",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Traffic hacks for growth",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -1588,6 +1558,16 @@
       "time": "2026-12-20T14:03:31.107925",
       "status": "keep",
       "reason": "Direct search result for Charlie Johnson, a known fitness business coach, likely containing ad spend strategy and positioning tactics relevant to how online fitness coaches acquire customers and scale their businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Boosting, Start Trialing: The 6-8 Week Plan To 100K For Fitness Coaches",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-20T18:43:07.895279",
+      "status": "keep",
+      "reason": "Directly relevant competitor offering a specific business growth framework (6-8 week plan to $100K) from Charlie Johnson, a known fitness business coach targeting online coaches' revenue scaling challenges.",
       "track": "competitor"
     },
     {
@@ -2299,21 +2279,31 @@
       "status": "keep",
       "reason": "Dan Martell is an influential business strategist and founder; content about pre-AI skills is directly relevant for coaching business operators needing to adapt their business model and content strategy in an AI-driven creator economy.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "It's Boring, But It Made Me $100M",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-20T18:44:12.092549",
+      "status": "keep",
+      "reason": "Alex Hormozi is a highly influential business thinker who regularly shares monetization strategies and scaling principles; a title claiming \"$100M\" suggests concrete business lessons applicable to fitness coaching business models and content strategy.",
+      "track": "business"
     }
   ],
   "stats": {
     "niche_kept": 380,
     "niche_rejected": 637,
     "niche_scanned": 1018,
-    "comp_kept": 276,
-    "comp_rejected": 1508,
-    "comp_scanned": 1798,
-    "busi_kept": 373,
-    "busi_rejected": 1172,
-    "busi_scanned": 1549,
-    "last_scan": "2026-12-20T14:05:43.137060",
-    "total_kept": 1029,
-    "total_rejected": 3317,
+    "comp_kept": 277,
+    "comp_rejected": 1515,
+    "comp_scanned": 1806,
+    "busi_kept": 374,
+    "busi_rejected": 1174,
+    "busi_scanned": 1552,
+    "last_scan": "2026-12-20T18:45:16.266238",
+    "total_kept": 1031,
+    "total_rejected": 3326,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

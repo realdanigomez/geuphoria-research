@@ -2,36 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Building a business vs building a brand, which is more important?",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:58.041065",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You need to stop micromanaging your team and let them cook.",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:58.196371",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You need to build the people, so they can build the business",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:58.345990",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "You can't grow a business if you penny pinch",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2969,43 @@
       "status": "reject",
       "reason": "Search result lacks actual content about AI playbooks or Dan Martell's insights; mere title and search term without substantive business strategy, framework, or actionable intelligence provided.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "It's Boring, But It Made Me $100M",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-20T18:44:12.092549",
+      "status": "keep",
+      "reason": "Alex Hormozi is a highly influential business thinker who regularly shares monetization strategies and scaling principles; a title claiming \"$100M\" suggests concrete business lessons applicable to fitness coaching business models and content strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Practice makes instinct",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-20T18:44:21.066318",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Sam Ovens provided; no specific, actionable intelligence present to evaluate.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Metrics for business success",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-20T18:44:21.774396",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific insights about metrics cannot provide actionable business intelligence",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1549,
-    "kept": 373,
-    "rejected": 1172,
-    "last_scan": "2026-12-20T14:05:43.133840",
+    "scanned": 1552,
+    "kept": 374,
+    "rejected": 1174,
+    "last_scan": "2026-12-20T18:45:16.262964",
     "platforms": [
       "YouTube",
       "Google",
