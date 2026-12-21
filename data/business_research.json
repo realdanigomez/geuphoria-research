@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "You can't grow a business if you penny pinch",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-24T04:54:58.517227",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Do What You Want, No One Will Remember",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Search query alone without actual content, findings, or specific insights about metrics cannot provide actionable business intelligence",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How To Make Money So Effectively It Feels ILLEGAL (2027)",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-21T01:29:03.758424",
+      "status": "reject",
+      "reason": "Title suggests clickbait with no actual content provided; search term alone doesn't confirm presence of specific business strategies, frameworks, or actionable insights about monetization or fitness coaching business models.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1552,
+    "scanned": 1553,
     "kept": 374,
-    "rejected": 1174,
-    "last_scan": "2026-12-20T22:08:53.209982",
+    "rejected": 1175,
+    "last_scan": "2026-12-21T01:30:06.462864",
     "platforms": [
       "YouTube",
       "Google",
