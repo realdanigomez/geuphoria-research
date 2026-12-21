@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Do What You Want, No One Will Remember",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.122915",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "The #1 Skill Everyone Should Learn",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Title suggests clickbait with no actual content provided; search term alone doesn't confirm presence of specific business strategies, frameworks, or actionable insights about monetization or fitness coaching business models.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "It's Boring, But It Makes My Companies $250M/Year",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-21T07:42:19.624015",
+      "status": "keep",
+      "reason": "Alex Hormozi sharing specific revenue metrics and likely discussing unglamorous but profitable business fundamentals that could inform content strategy, pricing models, or business scaling lessons for a fitness coaching business.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1553,
-    "kept": 374,
+    "scanned": 1554,
+    "kept": 375,
     "rejected": 1175,
-    "last_scan": "2026-12-21T01:30:06.462864",
+    "last_scan": "2026-12-21T07:43:22.083611",
     "platforms": [
       "YouTube",
       "Google",

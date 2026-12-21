@@ -1572,16 +1572,6 @@
     },
     {
       "source": "YouTube",
-      "title": "Do What You Want, No One Will Remember",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.122915",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "The #1 Skill Everyone Should Learn",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2289,6 +2279,16 @@
       "status": "keep",
       "reason": "Alex Hormozi is a highly influential business thinker who regularly shares monetization strategies and scaling principles; a title claiming \"$100M\" suggests concrete business lessons applicable to fitness coaching business models and content strategy.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "It's Boring, But It Makes My Companies $250M/Year",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-21T07:42:19.624015",
+      "status": "keep",
+      "reason": "Alex Hormozi sharing specific revenue metrics and likely discussing unglamorous but profitable business fundamentals that could inform content strategy, pricing models, or business scaling lessons for a fitness coaching business.",
+      "track": "business"
     }
   ],
   "stats": {
@@ -2298,11 +2298,11 @@
     "comp_kept": 277,
     "comp_rejected": 1515,
     "comp_scanned": 1806,
-    "busi_kept": 374,
+    "busi_kept": 375,
     "busi_rejected": 1175,
-    "busi_scanned": 1553,
-    "last_scan": "2026-12-21T01:30:06.465492",
-    "total_kept": 1031,
+    "busi_scanned": 1554,
+    "last_scan": "2026-12-21T07:43:22.086287",
+    "total_kept": 1032,
     "total_rejected": 3327,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
