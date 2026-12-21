@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Traffic hacks for growth",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-17T19:16:53.906089",
-      "status": "keep",
-      "reason": "Local score 2: competitor strategy markers",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "7 Rules Every Man Needs to Master Life | EP. 216",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:51.945933",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The System Working Against You",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:52.110956",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Finding Your Higher Purpose",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:52.282593",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Power of Physical Mastery",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:52.584276",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Escaping Financial Dependence",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:52.742775",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Cultivating Healthy Relationships",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T01:46:52.905294",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Search filters",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:55.904979",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Keyboard shortcuts",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Search query alone without actual findings, content, strategy details, or specific intelligence about how Charlie Johnson teaches fitness coaches to build their business",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How a 24 Year Old Bikini Athlete Built a $70k/mo Business From Her Laptop | Tabby Knight",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:31.809322",
+      "status": "reject",
+      "reason": "While the title mentions a successful fitness business, the finding lacks specific details about business strategy, coaching methodology, or systems that would be actionable intelligence for online fitness coaches building their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Meet Tabby Knights – $70K/Month at 24",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:32.536739",
+      "status": "reject",
+      "reason": "Title mentions a person's income but finding lacks specific details about business strategy, coaching methods, offers, or positioning that would be actionable intelligence for online fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why Discomfort Creates Success",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:33.462867",
+      "status": "reject",
+      "reason": "The title is a generic motivational statement with no specific intelligence about fitness business coaching, strategies, offers, or positioning. The search query alone doesn't confirm the content actually discusses Charlie Johnson's business model or coaching methods.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Overcoming Seizures \\u0026 Serious Health Issues",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:34.175773",
+      "status": "reject",
+      "reason": "Search query mentions Charlie Johnson but finding is about seizures and health issues, not fitness business coaching strategy, programs, or positioning for online coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building a Successful Online Coaching Business",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:34.869335",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about business strategy, offers, or positioning from Charlie Johnson or similar coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Scaling a Business \\u0026 Learning to Ask for Help",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:35.555828",
+      "status": "reject",
+      "reason": "Search query alone without actual content about Charlie Johnson's business strategy, offers, or methods provides no actionable intelligence for building an online fitness coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "PEDs, Female Bodybuilding \\u0026 Health Risks",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:36.341843",
+      "status": "reject",
+      "reason": "Content is about PEDs and female bodybuilding health risks, not about Charlie Johnson's business coaching strategies, offers, or how he helps online fitness coaches build their businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Returning to Bikini Competition",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-21T17:33:37.043042",
+      "status": "reject",
+      "reason": "Contains only a bikini competition topic with no business coaching strategy, offers, or positioning intelligence about helping online fitness coaches build their business.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1806,
+    "scanned": 1814,
     "kept": 277,
-    "rejected": 1515,
-    "last_scan": "2026-12-21T07:42:17.882995",
+    "rejected": 1523,
+    "last_scan": "2026-12-21T17:34:34.260570",
     "platforms": [
       "YouTube",
       "Google",

@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The #1 Skill Everyone Should Learn",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.276209",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How To Not Let 1 Bad Day Spiral Into More",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "keep",
       "reason": "Alex Hormozi sharing specific revenue metrics and likely discussing unglamorous but profitable business fundamentals that could inform content strategy, pricing models, or business scaling lessons for a fitness coaching business.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-21T17:34:36.066845",
+      "status": "reject",
+      "reason": "Title is clickbait with no actual content provided; search-only reference to Alex Hormozi without substantive business insights, strategies, or lessons applicable to fitness coaching business model.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1554,
+    "scanned": 1555,
     "kept": 375,
-    "rejected": 1175,
-    "last_scan": "2026-12-21T07:43:22.083611",
+    "rejected": 1176,
+    "last_scan": "2026-12-21T17:35:38.901612",
     "platforms": [
       "YouTube",
       "Google",
