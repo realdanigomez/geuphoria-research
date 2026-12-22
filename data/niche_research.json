@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Element 1",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:26.844242",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Element 2",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:27.031268",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Element 3",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-04T12:42:27.206676",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Pillar 3: Programming",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-04T17:16:00.657923",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Increase Your Value by Acquiring Skills",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-10-07T04:09:46.798235",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Real Reason Fitness Coaches Don't Get Clients",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-10-08T09:21:21.082257",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Start Your Online Coaching Business TODAY",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "keep",
       "reason": "Directly addresses client acquisition, a core pain point for fitness coaches, with seasonal timing intelligence that impacts their revenue planning and marketing strategy.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "5 Tips to Start a Coaching Business - Beginner Friendly!",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:25.101005",
+      "status": "reject",
+      "reason": "Generic beginner tips lack specificity to online fitness coaches' actual pain points (client acquisition, pricing models, burnout, scaling systems, retention); too broad to provide actionable intelligence for this niche.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Figure Out Your Unique Solution",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:25.718743",
+      "status": "reject",
+      "reason": "Generic coaching business advice without specific insight into online fitness coaches' actual pain points, struggles, or solutions to their unique challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Test Out Your Solution",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:26.407988",
+      "status": "reject",
+      "reason": "Generic search query lacks specific pain points, solutions, or actionable insights—too broad to inform fitness coaching business challenges or strategies.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Get Up to 3 Testimonials",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:27.300422",
+      "status": "reject",
+      "reason": "Generic testimonial advice lacks specificity to fitness coaches' unique challenges—doesn't address how they acquire testimonials, overcome client reluctance, or leverage them for fitness-specific marketing and scaling.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Choose Your Business Model",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:28.189464",
+      "status": "reject",
+      "reason": "Too generic and broad; lacks specific insights into fitness coaches' actual pain points, struggles, or business challenges. No actionable intelligence for the fitness coaching niche.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Coaching Training",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2026-12-22T14:46:28.850325",
+      "status": "reject",
+      "reason": "Too generic and broad; lacks specific pain points, struggles, or actionable insights relevant to online fitness coaches' unique challenges",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1018,
+    "scanned": 1024,
     "kept": 380,
-    "rejected": 637,
-    "last_scan": "2026-12-22T06:55:40.179524",
+    "rejected": 643,
+    "last_scan": "2026-12-22T14:47:26.168107",
     "platforms": [
       "Reddit",
       "YouTube",

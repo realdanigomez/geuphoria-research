@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "General",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:56.469661",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Subtitles and closed captions",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:56.632935",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Spherical Videos",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:56.803401",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Reality of Self-Defense",
-      "text": "Search: Bedros Keuilian online fitness",
-      "url": "",
-      "time": "2026-11-18T09:42:42.325215",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "How To Build Muscle After 40 (Should You Lift Heavy or Light?)",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-18T18:38:14.667610",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "How heavy should you lift?",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-18T18:38:14.877733",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "You must redefine what heavy means",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-18T18:38:15.082827",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to apply heavy lifting",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-18T18:38:15.301541",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "The secret to lifting forever",
       "text": "Search: Vince Del Monte fitness coach",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "keep",
       "reason": "Direct interview with Vince Del Monte, a recognized fitness business coach, likely discussing foundational business strategy mistakes—useful for understanding competitor positioning and common pitfalls in online fitness coach business building.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "How I Used AI To Write A VSL In Italian Without Speaking It: Fitness Coach AI Funnel Strategy",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:33.298298",
+      "status": "keep",
+      "reason": "Contains specific AI + VSL strategy from established fitness business coach (Charlie Johnson) that coaches can apply to expand market reach and automate funnel creation—directly applicable tactic for scaling coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Setting aggressive traffic goals",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:34.110986",
+      "status": "reject",
+      "reason": "Search query alone provides no actual content, strategy, offer details, or business intelligence about how Charlie Johnson helps online fitness coaches - requires the actual article/resource content to evaluate relevance.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Testing and tracking ads",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:34.803882",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about Charlie Johnson's strategy, offers, or business approach provides no actionable competitive intelligence.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Budget strategy and testing",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:35.523401",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, strategy, offers, or positioning details about Charlie Johnson's business coaching approach or methods.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Audience quality checks",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:36.544482",
+      "status": "reject",
+      "reason": "Search query alone without results, strategy details, offers, or competitive positioning information provides no actionable intelligence about how Charlie Johnson or competitors build their fitness coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "High budget quick testing",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:37.272064",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, strategy details, offers, or positioning information from Charlie Johnson or competitors. No actionable intelligence provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Action plan and next steps",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:37.935175",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, findings, or specific intelligence about Charlie Johnson's strategy, offers, positioning, or business model provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Forecast and final advice",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-22T14:47:38.706626",
+      "status": "reject",
+      "reason": "Search query alone provides no actual intelligence about Charlie Johnson's business strategy, content, offers, or positioning—only confirms he exists as a potential competitor to research.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1816,
-    "kept": 278,
-    "rejected": 1524,
-    "last_scan": "2026-12-22T06:56:43.856057",
+    "scanned": 1824,
+    "kept": 279,
+    "rejected": 1531,
+    "last_scan": "2026-12-22T14:48:36.013419",
     "platforms": [
       "YouTube",
       "Google",

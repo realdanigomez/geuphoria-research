@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Why Diary Of A CEO, Alex Hormozi \\u0026 Chris Williamson Won't Make You Rich",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:46.425606",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "I LOVE doing stuff like this and I'm PUMPED to see more of you tomorrow!",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-26T05:46:51.995398",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why a Second Business Won't Get You From $7M to $20M",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-26T12:14:34.696043",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "52 Minutes of Raw Business Advice You Can’t Afford to Ignore",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:12.214439",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "For all the AI doomsdayers",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:12.422798",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Define what good looks like before you call someone lazy.",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:12.603983",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "You don’t need another new business strategy.",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:12.774764",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Keeping customers beats replacing them every year.",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:13.002338",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Everything you’ve ever wanted is on the other side of 10 years of uncertainty, rejection, and",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "keep",
       "reason": "Dan Martell is an influential business strategist and creator economy expert; testing 10 posts daily with data feedback loops is a specific, actionable content distribution and optimization strategy directly applicable to fitness coaching businesses scaling their audience.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How Super Wealthy People Actually Get Rich (2027)",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T14:48:37.638887",
+      "status": "reject",
+      "reason": "Title suggests wealth-building content but finding only shows a search query for Alex Hormozi without actual insights, strategies, or substantive business intelligence provided.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Starting From Zero In 2027",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:40.881614",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, article, or specific business insights provided to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "My First £10,000 Month",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:41.856568",
+      "status": "keep",
+      "reason": "Direct case study from influential business figure (Charlie Morgan) demonstrating monetization milestone with likely breakdown of strategies, tactics, and lessons applicable to coaching business models and revenue scaling.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "What Business To Start",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:42.586684",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or insights. No specific business strategy, lessons, or actionable intelligence present to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Vehicle And The Driver",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:43.330189",
+      "status": "reject",
+      "reason": "Search query alone without actual content, article, or insights from Charlie Morgan—no actionable business intelligence to extract",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Step 1: Pick A Proven Market",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:44.059051",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific business insights about market selection. No substantive intelligence to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Step 2: Copy The Problem They Already Pay To Solve",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:44.847771",
+      "status": "keep",
+      "reason": "Direct reference to Charlie Morgan's proven copywriting/marketing framework about identifying paying customer problems—foundational strategy for fitness coaching offers and sales page optimization.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Step 3: Build Your Offer In An Afternoon",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T14:48:45.832969",
+      "status": "keep",
+      "reason": "Charlie Morgan is an influential business strategist known for offer design and business model frameworks; \"Build Your Offer In An Afternoon\" suggests actionable methodology for creating coaching offers, directly applicable to fitness coaching business model development and pricing strategy.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1567,
-    "kept": 376,
-    "rejected": 1187,
-    "last_scan": "2026-12-22T06:57:56.720406",
+    "scanned": 1575,
+    "kept": 379,
+    "rejected": 1192,
+    "last_scan": "2026-12-22T14:49:45.805681",
     "platforms": [
       "YouTube",
       "Google",
