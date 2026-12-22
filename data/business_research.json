@@ -2,116 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The Sacrifices Needed To Be Successful",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.537368",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Hormozi’s Flip To Discovering Happiness",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.682177",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Alex’s Blueprint For A Successful Life",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.797321",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why You Need To Master The Boring, Mundane Middle",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-24T16:52:14.928733",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Get Paid $10K to Speak, Then Make $40K More",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-25T04:06:43.338205",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Stop Setting Revenue Goals (Do This Instead)",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-25T13:51:14.370601",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "52 Minutes of Business Advice You Can’t Afford to Ignore",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:45.537405",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How I Would Build a Personal Brand in 2027 (If I Had to Start Over)",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:45.713253",
-      "status": "keep",
-      "reason": "Local score 3: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "At 21, He Makes $600K a Month. His Ads Are the Ceiling.",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:45.889309",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "200 Cold Calls, 2 Customers: That's Not Luck, That's Math",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:46.065184",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Alex Hormozi Deleted His Tony Robbins Interview (AND I THINK I KNOW WHY…)",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T05:46:46.241825",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Why Diary Of A CEO, Alex Hormozi \\u0026 Chris Williamson Won't Make You Rich",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2999,13 +2889,123 @@
       "status": "reject",
       "reason": "Search query without actual content; no specific strategies, tactics, or insights provided to extract value from",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Making Money Is Hard Until You Learn This",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T06:56:45.461902",
+      "status": "reject",
+      "reason": "Title is clickbait without actual content provided; no specific business insights, strategies, or Alex Hormozi teachings are present to evaluate for actionable intelligence.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "High-tier business models",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T06:56:48.924698",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific business model details provided; no actionable intelligence or concrete strategy present to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "E-commerce and AI agencies",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T06:56:49.646315",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific strategies from Charlie Morgan that could inform business decisions or content creation.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Content and management",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T06:56:50.254411",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or intelligence provided to analyze",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Low-tier and risky models",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T06:56:51.086280",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or strategies provided—cannot evaluate business value without the actual material from Charlie Morgan",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "YouTube and sales roles",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-22T06:56:51.988517",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific information about YouTube, sales roles, or Charlie Morgan's teachings provides no actionable intelligence or concrete business strategy to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Using AI Like Google, Automate The Whole Process",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-22T06:56:55.497795",
+      "status": "reject",
+      "reason": "Title suggests AI automation advice but contains only a name search with no actual content, strategy, or actionable insights present.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Using AI as a Glorified Google Search",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-22T06:56:56.279140",
+      "status": "reject",
+      "reason": "Title alone lacks specific actionable intelligence; no detail provided on what AI strategy is being advocated or how it differs from search approaches relevant to fitness coaching business",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How Martell on Business Runs End-to-End",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-22T06:56:56.968288",
+      "status": "reject",
+      "reason": "Search result only references Dan Martell by name without providing specific business insights, strategies, or actionable intelligence about his methods or thinking.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Auto-Capture, Auto-Edit \\u0026 Auto-Schedule",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-22T06:56:57.822315",
+      "status": "reject",
+      "reason": "Title suggests a tool/feature overview without substantive business strategy, entrepreneurship lessons, or insights from Dan Martell that would inform fitness coaching content business decisions.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Testing 10 Posts a Day With a Data Feedback Loop",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-22T06:56:58.756661",
+      "status": "keep",
+      "reason": "Dan Martell is an influential business strategist and creator economy expert; testing 10 posts daily with data feedback loops is a specific, actionable content distribution and optimization strategy directly applicable to fitness coaching businesses scaling their audience.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1556,
-    "kept": 375,
-    "rejected": 1177,
-    "last_scan": "2026-12-22T00:03:31.109680",
+    "scanned": 1567,
+    "kept": 376,
+    "rejected": 1187,
+    "last_scan": "2026-12-22T06:57:56.720406",
     "platforms": [
       "YouTube",
       "Google",
