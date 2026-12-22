@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Keyboard shortcuts",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:56.077094",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Playback",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T01:46:56.305240",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "General",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2979,33 @@
       "status": "reject",
       "reason": "Contains only a bikini competition topic with no business coaching strategy, offers, or positioning intelligence about helping online fitness coaches build their business.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "2024 Monday Sweat with Coach Vince",
+      "text": "Search: Vince Del Monte fitness coach",
+      "url": "",
+      "time": "2026-12-22T00:01:22.607897",
+      "status": "reject",
+      "reason": "No specific business intelligence provided—only a generic event title with a search query. Contains no strategy, positioning, offer details, or actionable insights about how Vince Del Monte helps online fitness coaches build their business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Building Your Business on the Wrong Foundation (ft. Vince Del Monte)",
+      "text": "Search: Vince Del Monte fitness coach",
+      "url": "",
+      "time": "2026-12-22T00:01:23.558555",
+      "status": "keep",
+      "reason": "Direct interview with Vince Del Monte, a recognized fitness business coach, likely discussing foundational business strategy mistakes—useful for understanding competitor positioning and common pitfalls in online fitness coach business building.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1814,
-    "kept": 277,
-    "rejected": 1523,
-    "last_scan": "2026-12-21T17:34:34.260570",
+    "scanned": 1816,
+    "kept": 278,
+    "rejected": 1524,
+    "last_scan": "2026-12-22T00:02:26.250573",
     "platforms": [
       "YouTube",
       "Google",
