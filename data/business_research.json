@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Everything you’ve ever wanted is on the other side of 10 years of uncertainty, rejection, and",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-26T18:49:13.210575",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "LIVE - 🔴Every Day Live 10 am Church | [ 27 - 10 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-27T08:13:24.829949",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Join us for Everyday Live |Be Blessed Spiritually |Br.Sam Ovens #viral #trending #hosannaministries ",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-27T08:13:24.968592",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "LIVE - 🔴ఒకరికోసం ఒకరు ప్రార్థిద్దాం | ప్రతి సోమవారం evening 7 pm [ 26-10-2026 ] #Live | Br.Sam Ovens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-27T08:13:25.095125",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "LIVE - 🔴Every Day Live 10 am Church | [ 26 - 10 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
-      "text": "Search: Sam Ovens",
-      "url": "",
-      "time": "2026-10-27T08:13:25.239651",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to Build an AI Agent for Every Part of Your Life",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-28T16:13:25.928519",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "If I could start over in business, I'd do this sooner",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:05.790446",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Build a Strong Brand?",
       "text": "Search: \"Alex Hormozi\" site:youtube.com",
       "url": "",
@@ -2999,13 +2929,83 @@
       "status": "keep",
       "reason": "Charlie Morgan is an influential business strategist known for offer design and business model frameworks; \"Build Your Offer In An Afternoon\" suggests actionable methodology for creating coaching offers, directly applicable to fitness coaching business model development and pricing strategy.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Bottlenecks Alex Found in 11 Different Businesses",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:05.902148",
+      "status": "keep",
+      "reason": "Alex Hormozi's analysis of bottlenecks across multiple business models provides directly applicable operational insights for scaling a fitness coaching business, including potential framework for identifying and resolving growth constraints specific to the creator economy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Selling an established business",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:06.693898",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Alex Hormozi on selling businesses. No actionable intelligence provided to extract or apply.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Evaluating acquisition risks",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:07.453163",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific insights from Alex Hormozi on acquisition risks—no actionable intelligence provided to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Scaling home services",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:08.156145",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Alex Hormozi on scaling home services—no actionable intelligence to extract",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Managing legacy business growth",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:08.931787",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Alex Hormozi. No specific business intelligence or actionable lessons present.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Workflow-based organization",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:09.746797",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Alex Hormozi. No specific business intelligence, frameworks, or actionable lessons provided to extract or build upon.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Balancing purpose and career",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:10.645249",
+      "status": "reject",
+      "reason": "Search result title lacks specificity; no concrete business insight, strategy, or lesson evident. \"Balancing purpose and career\" is generic self-help content without actionable business intelligence or creator economy value.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1575,
-    "kept": 379,
-    "rejected": 1192,
-    "last_scan": "2026-12-22T14:49:45.805681",
+    "scanned": 1582,
+    "kept": 380,
+    "rejected": 1198,
+    "last_scan": "2026-12-22T20:43:13.956566",
     "platforms": [
       "YouTube",
       "Google",

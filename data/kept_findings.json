@@ -1572,23 +1572,23 @@
     },
     {
       "source": "YouTube",
-      "title": "Everything you’ve ever wanted is on the other side of 10 years of uncertainty, rejection, and",
-      "text": "Search: Alex Hormozi",
+      "title": "Get The Unfair Advantage | EP. 221",
+      "text": "Search: Bedros Keuilian online fitness",
       "url": "",
-      "time": "2026-10-26T18:49:13.210575",
+      "time": "2026-12-22T20:40:58.684648",
       "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
+      "reason": "Direct reference to Bedros Keuilian, a known fitness business coach, suggests content likely covers business strategies, offers, or positioning tactics for online fitness coaches.",
+      "track": "competitor"
     },
     {
       "source": "YouTube",
-      "title": "If I could start over in business, I'd do this sooner",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
+      "title": "I Reckon You Can Hit 100K In 6-8 Weeks: The Traffic-First Action Plan For Fitness Coaches",
+      "text": "Search: Charlie Johnson fitness business",
       "url": "",
-      "time": "2026-10-28T16:14:05.790446",
+      "time": "2026-12-22T20:41:02.385605",
       "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
+      "reason": "Charlie Johnson is a known fitness business coach; this title suggests a specific revenue model (100K in 6-8 weeks) and traffic-first positioning strategy worth analyzing for competitive differentiation and offer structure.",
+      "track": "competitor"
     },
     {
       "source": "YouTube",
@@ -2149,21 +2149,31 @@
       "status": "keep",
       "reason": "Charlie Morgan is an influential business strategist known for offer design and business model frameworks; \"Build Your Offer In An Afternoon\" suggests actionable methodology for creating coaching offers, directly applicable to fitness coaching business model development and pricing strategy.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Bottlenecks Alex Found in 11 Different Businesses",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-22T20:42:05.902148",
+      "status": "keep",
+      "reason": "Alex Hormozi's analysis of bottlenecks across multiple business models provides directly applicable operational insights for scaling a fitness coaching business, including potential framework for identifying and resolving growth constraints specific to the creator economy.",
+      "track": "business"
     }
   ],
   "stats": {
     "niche_kept": 380,
     "niche_rejected": 643,
     "niche_scanned": 1024,
-    "comp_kept": 279,
-    "comp_rejected": 1531,
-    "comp_scanned": 1824,
-    "busi_kept": 379,
-    "busi_rejected": 1192,
-    "busi_scanned": 1575,
-    "last_scan": "2026-12-22T14:49:45.808933",
-    "total_kept": 1038,
-    "total_rejected": 3366,
+    "comp_kept": 281,
+    "comp_rejected": 1537,
+    "comp_scanned": 1832,
+    "busi_kept": 380,
+    "busi_rejected": 1198,
+    "busi_scanned": 1582,
+    "last_scan": "2026-12-22T20:43:13.964010",
+    "total_kept": 1041,
+    "total_rejected": 3378,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
