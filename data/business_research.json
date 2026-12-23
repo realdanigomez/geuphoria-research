@@ -2,36 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Alex Hormozi: He Paid $6000 for a Napkin",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:06.930400",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The full recap from #AIFS",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-28T21:15:31.180732",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How To Get To $100K a Month Without Burning Money on Ads",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-29T20:04:35.222258",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Introduction to wealth levels",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2969,43 @@
       "status": "reject",
       "reason": "Title references Dan Martell but provides no actual content, insights, or actionable intelligence—just a search term without substantive business strategy or applicable lessons.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The more you say in a sale the less you sell.",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-23T20:52:07.859001",
+      "status": "keep",
+      "reason": "Direct sales strategy from influential business thinker Alex Hormozi about messaging brevity and conversion optimization—applicable to fitness coaching sales pages, email sequences, and client acquisition funnels.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Brutal Psychology of Super Rich People",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-23T20:52:08.804842",
+      "status": "reject",
+      "reason": "Title promises psychology insights but search result alone doesn't confirm the content contains actionable business strategies, specific frameworks, or verified insights—needs actual article text to validate relevance.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "I Built a 1-Person Content Engine with AI",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-23T20:52:15.348133",
+      "status": "keep",
+      "reason": "Dan Martell is an influential business thinker in the creator economy; \"1-Person Content Engine with AI\" directly applies to scaling a fitness coaching business with limited resources, offering actionable automation strategies relevant to content production workflows.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1586,
-    "kept": 381,
-    "rejected": 1201,
-    "last_scan": "2026-12-23T15:05:29.838441",
+    "scanned": 1589,
+    "kept": 383,
+    "rejected": 1202,
+    "last_scan": "2026-12-23T20:53:13.618423",
     "platforms": [
       "YouTube",
       "Google",
