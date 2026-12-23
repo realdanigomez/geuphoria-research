@@ -2,36 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Alex Hormozi, Jeff Bezos, and Warren Buffet help me make ...",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:06.383221",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Alex Hormozi: Skills Are the Only Legacy",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:06.589012",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Alex Hormozi Pitched His Wife on the First Date",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:06.758653",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Alex Hormozi: He Paid $6000 for a Napkin",
       "text": "Search: \"Alex Hormozi\" site:youtube.com",
       "url": "",
@@ -2999,13 +2969,43 @@
       "status": "reject",
       "reason": "Title and text provide no substantive content—only a live stream announcement with date/time. No business insights, strategies, or actionable intelligence present to extract or learn from.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Good, Better, Best (AI EDITION)",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-23T15:04:29.337378",
+      "status": "reject",
+      "reason": "No actual content provided—only a title and search term. Cannot evaluate for specific, actionable business insights without the substantive material.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "I Built a 1-Person Media Machine with AI",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-23T15:04:30.460255",
+      "status": "keep",
+      "reason": "Dan Martell is an influential business thinker specializing in scaling and automation; a 1-person media machine with AI directly applies to solopreneur fitness coaching business models and content production efficiency.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The REAL Reason Your AI Still Needs You All Day",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-23T15:04:31.482827",
+      "status": "reject",
+      "reason": "Title references Dan Martell but provides no actual content, insights, or actionable intelligence—just a search term without substantive business strategy or applicable lessons.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1583,
-    "kept": 380,
-    "rejected": 1199,
-    "last_scan": "2026-12-23T07:04:38.634643",
+    "scanned": 1586,
+    "kept": 381,
+    "rejected": 1201,
+    "last_scan": "2026-12-23T15:05:29.838441",
     "platforms": [
       "YouTube",
       "Google",

@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Demographics and pricing",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T18:38:23.156237",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Follower growth and messaging",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-18T18:38:23.369512",
-      "status": "keep",
-      "reason": "Local score 2: competitor strategy markers",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "It's This Easy To Get Fitness Clients In 2026",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-18T18:38:26.264425",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Best Weight Loss Program",
-      "text": "Search: Vince Del Monte fitness coach",
-      "url": "",
-      "time": "2026-11-20T07:37:35.984070",
-      "status": "reject",
-      "reason": "Search query alone without actual content about Vince Del Monte's business strategy, programs, offers, or positioning provides no actionable intelligence for competing fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Search filters",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-20T22:57:58.632936",
-      "status": "reject",
-      "reason": "Search query alone provides no actionable intelligence about Brian Mark's business strategy, offers, positioning, or coaching methods - it only shows a search was performed without results or details.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Keyboard shortcuts",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-20T22:57:59.390200",
-      "status": "reject",
-      "reason": "Search term alone with no actual content about Brian Mark's business strategy, offers, positioning, or coaching methods provides no actionable intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Playback",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-20T22:58:00.187483",
-      "status": "reject",
-      "reason": "Search query alone provides no actual intelligence about Brian Mark's strategy, content, offers, or positioning—only confirmation he exists as a search result.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "General",
-      "text": "Search: Brian Mark fitness coaching",
-      "url": "",
-      "time": "2026-11-20T22:58:01.034103",
-      "status": "reject",
-      "reason": "Search query alone without actual content, findings, or intelligence about Brian Mark's strategy, offers, positioning, or business approach provides no actionable competitive intelligence.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Subtitles and closed captions",
       "text": "Search: Brian Mark fitness coaching",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Search query alone without results, strategy details, offers, or competitive intelligence about how Charlie Johnson's business operates or positions itself",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "85% of Revenue Came From Paid VSL: The Profit Tracking System That Scaled a Fitness Brand to $300k",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:18.149490",
+      "status": "keep",
+      "reason": "Contains specific case study on VSL monetization strategy and profit tracking system used by fitness business coach to scale to $300k—directly applicable to online fitness coach business models.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Business Name and Branding",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:19.001059",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about business strategy, offers, or positioning from Charlie Johnson's coaching program",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Unique Brand and Ads",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:19.832046",
+      "status": "reject",
+      "reason": "Search query alone provides no actual content, strategy, offer details, or competitive intelligence—just a name without findings to analyze.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Avoid Copying Others",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:20.481068",
+      "status": "reject",
+      "reason": "Search query alone without actual findings about Charlie Johnson's strategy, content, offers, or positioning provides no actionable intelligence",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "AI for Cheap Attention",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:21.238833",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about Charlie Johnson's strategy, offers, or business model provides no actionable information.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Scaling with Paid Ads",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:22.075258",
+      "status": "reject",
+      "reason": "Search query alone provides no actual content, strategy, or business intelligence about Charlie Johnson's offerings, positioning, or methods for helping fitness coaches scale their businesses.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Paid Ads and AI Cash Machine",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:23.034808",
+      "status": "reject",
+      "reason": "No specific intelligence provided about the resource - only a search query without details on actual strategy, content, offers, or positioning of Charlie Johnson's coaching business model.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Tracking Ad Profitability",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-23T15:03:23.887047",
+      "status": "reject",
+      "reason": "Search query alone without actual findings, content, strategy details, offers, or positioning intelligence about the competitor or their business coaching approach.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1832,
-    "kept": 281,
-    "rejected": 1537,
-    "last_scan": "2026-12-23T07:03:33.456666",
+    "scanned": 1840,
+    "kept": 282,
+    "rejected": 1544,
+    "last_scan": "2026-12-23T15:04:21.966269",
     "platforms": [
       "YouTube",
       "Google",
