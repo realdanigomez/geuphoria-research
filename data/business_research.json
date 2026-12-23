@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Build a Strong Brand?",
-      "text": "Search: \"Alex Hormozi\" site:youtube.com",
-      "url": "",
-      "time": "2026-10-28T16:14:05.969110",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Alex Hormozi, Jeff Bezos, and Warren Buffet help me make ...",
       "text": "Search: \"Alex Hormozi\" site:youtube.com",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Search result title lacks specificity; no concrete business insight, strategy, or lesson evident. \"Balancing purpose and career\" is generic self-help content without actionable business intelligence or creator economy value.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "LIVE - 🔴 Christmas Series | Morning10 am | [ 23 - 12 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-23T07:03:43.339381",
+      "status": "reject",
+      "reason": "Title and text provide no substantive content—only a live stream announcement with date/time. No business insights, strategies, or actionable intelligence present to extract or learn from.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1582,
+    "scanned": 1583,
     "kept": 380,
-    "rejected": 1198,
-    "last_scan": "2026-12-23T01:02:48.878891",
+    "rejected": 1199,
+    "last_scan": "2026-12-23T07:04:38.634643",
     "platforms": [
       "YouTube",
       "Google",
