@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Start Your Online Coaching Business TODAY",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-09T08:26:27.803482",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Step 1: Are You Qualified to Coach? (Do You Need a Certification?)",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Too generic and broad; lacks specific pain points, struggles, or actionable insights relevant to online fitness coaches' unique challenges",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Setup Stripe",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-23T00:59:38.340958",
+      "status": "reject",
+      "reason": "Generic payment processing tutorial unrelated to fitness coaching business challenges, pain points, or operations. No insight into coach-specific struggles like client acquisition, retention, pricing strategy, or business scaling.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1024,
+    "scanned": 1025,
     "kept": 380,
-    "rejected": 643,
-    "last_scan": "2026-12-22T20:40:53.476994",
+    "rejected": 644,
+    "last_scan": "2026-12-23T01:00:40.764134",
     "platforms": [
       "Reddit",
       "YouTube",
