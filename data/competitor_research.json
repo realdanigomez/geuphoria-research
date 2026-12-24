@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Investing in mentors and skills",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T12:04:40.537034",
-      "status": "reject",
-      "reason": "Finding only mentions a search query without any actual content, strategy, offer details, or actionable intelligence about the competitor or their business approach.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Learning hard skills sooner",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T12:04:41.408555",
-      "status": "reject",
-      "reason": "Search query alone provides no actual intelligence about Charlie Johnson's business strategy, content, offers, or positioning—only confirmation he exists as a potential competitor to research further.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Specific skills for online success",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T12:04:42.437907",
-      "status": "reject",
-      "reason": "No specific intelligence provided. The finding only mentions a search query for Charlie Johnson without detailing any actual business strategy, content, offers, positioning, or actionable insights about how he helps online fitness coaches.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Ten-year journey and conclusion",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T12:04:43.291248",
-      "status": "reject",
-      "reason": "Title and search query suggest personal narrative rather than specific business strategy, offers, or positioning intelligence about fitness coaching business building.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why I Regret Not Leaving My Job Sooner: Business Growth And Mindset Lessons For Coaches",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T12:04:44.125382",
-      "status": "reject",
-      "reason": "Title suggests mindset/personal narrative rather than specific actionable business strategy, content tactics, offers, or positioning intelligence about how fitness business coaches build their coaching businesses.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Exact Setter Numbers To Hit 100K A Month: Fitness Coach Sales Funnel Tracking",
-      "text": "Search: Charlie Johnson fitness business",
-      "url": "",
-      "time": "2026-11-21T19:38:37.578540",
-      "status": "keep",
-      "reason": "Direct intelligence on fitness business coach (Charlie Johnson) with specific revenue target ($100K/month) and sales funnel methodology applicable to online fitness coaching business model.",
-      "track": "competitor"
-    },
-    {
-      "source": "YouTube",
       "title": "Creating Facebook graphic ads",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "reject",
       "reason": "Finding contains only a search query without actual content, strategy, offers, or positioning information about the competitor or their business approach.",
       "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop Negotiating With Your Goals",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:26.318488",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or his business coaching approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Redefining Your Personal Identity",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:26.947683",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about Bedros Keuilian or his business coaching approach.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Developing True Mental Resilience",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:27.823902",
+      "status": "reject",
+      "reason": "Finding mentions Bedros Keuilian as a search query but contains no actual intelligence about his strategies, offers, positioning, or business model—only a generic article title about mental resilience with no competitive content details provided.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "Building a Savage Physical Specimen",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:28.518777",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or intelligence about Bedros Keuilian's business strategy, offerings, or positioning for fitness coaches.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Financial Advantage Strategy",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:29.241075",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific intelligence about Bedros Keuilian's strategy, offers, or positioning that would be actionable for building an online fitness coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
+      "title": "The Six Unfair Advantages for 2027",
+      "text": "Search: Bedros Keuilian online fitness",
+      "url": "",
+      "time": "2026-12-24T15:24:29.845055",
+      "status": "reject",
+      "reason": "Finding contains only a search query with no actual content, strategy, offers, or positioning information about fitness business coaches or their methods.",
+      "track": "competitor"
     }
   ],
   "stats": {
-    "scanned": 1845,
+    "scanned": 1851,
     "kept": 283,
-    "rejected": 1548,
-    "last_scan": "2026-12-24T07:43:00.042983",
+    "rejected": 1554,
+    "last_scan": "2026-12-24T15:25:29.405372",
     "platforms": [
       "YouTube",
       "Google",
