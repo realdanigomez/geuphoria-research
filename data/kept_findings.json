@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "3 Simple Places to Find Your Expertise Right Now",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-09T08:26:28.326490",
-      "status": "keep",
-      "reason": "Local score 2: 0 pain, 0 goal, 2 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "how to scale online fitness coaching in 2026",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -1202,6 +1192,16 @@
     },
     {
       "source": "YouTube",
+      "title": "I Ranked Every Way to Get Online Fitness Coaching Clients",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-24T07:40:51.496088",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition, a core pain point for online fitness coaches; ranking different methods provides actionable strategies for solving one of their primary business challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "The Exact Setter Numbers To Hit 100K A Month: Fitness Coach Sales Funnel Tracking",
       "text": "Search: Charlie Johnson fitness business",
       "url": "",
@@ -2152,18 +2152,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 381,
-    "niche_rejected": 645,
-    "niche_scanned": 1027,
+    "niche_kept": 382,
+    "niche_rejected": 649,
+    "niche_scanned": 1032,
     "comp_kept": 283,
     "comp_rejected": 1548,
     "comp_scanned": 1845,
     "busi_kept": 383,
     "busi_rejected": 1202,
     "busi_scanned": 1589,
-    "last_scan": "2026-12-24T01:10:54.833195",
-    "total_kept": 1047,
-    "total_rejected": 3395,
+    "last_scan": "2026-12-24T07:44:03.494252",
+    "total_kept": 1048,
+    "total_rejected": 3399,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
