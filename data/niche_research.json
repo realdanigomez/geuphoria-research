@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "What is \\",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-09T08:26:28.069782",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Step 2: How to Find Your Niche \\u0026 Coaching Idea",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Generic title and search term lack specific insights into fitness coaches' actual pain points, struggles, or operational challenges; \"tips\" suggests surface-level content rather than deep problem analysis.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "I Ranked Every Way to Get Online Fitness Coaching Clients",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-24T01:07:49.411884",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition, a primary pain point for online fitness coaches; likely contains specific strategies and methods they can implement.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1026,
-    "kept": 380,
+    "scanned": 1027,
+    "kept": 381,
     "rejected": 645,
-    "last_scan": "2026-12-23T20:50:57.681965",
+    "last_scan": "2026-12-24T01:08:48.867021",
     "platforms": [
       "Reddit",
       "YouTube",
