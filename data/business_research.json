@@ -2,46 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Introduction to wealth levels",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-30T06:12:35.097449",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Level 1: High-income skills",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-30T06:12:35.292119",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Level 2: Buy back your time",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-30T06:12:35.466150",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Level 3: Empowerment and systems",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-30T06:12:35.646853",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Level 4: Leadership and growth",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2959,53 @@
       "status": "keep",
       "reason": "Dan Martell is an influential business thinker in the creator economy; \"1-Person Content Engine with AI\" directly applies to scaling a fitness coaching business with limited resources, offering actionable automation strategies relevant to content production workflows.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Achieve More in 1 Week than Most People Do in 24 Months",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2026-12-25T20:47:30.812037",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies provided; cannot assess actionable value without the substantive material from Alex Hormozi's work",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Introduction to daily habits",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-25T20:47:36.718200",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, or strategies from Dan Martell provided—cannot assess business value without substantive information.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Winning the night before",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-25T20:47:37.597383",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategy details provided; cannot assess business value without the substantive material from Dan Martell's work on this topic.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Protecting your morning",
+      "text": "Search: Dan Martell",
+      "url": "",
+      "time": "2026-12-25T20:47:38.279984",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Dan Martell - no actionable business intelligence provided",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1589,
+    "scanned": 1593,
     "kept": 383,
-    "rejected": 1202,
-    "last_scan": "2026-12-25T15:29:53.889367",
+    "rejected": 1206,
+    "last_scan": "2026-12-25T20:48:35.108608",
     "platforms": [
       "YouTube",
       "Google",
