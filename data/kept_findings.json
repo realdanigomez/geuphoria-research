@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "how to scale online fitness coaching in 2026",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-10T06:11:04.272896",
-      "status": "keep",
-      "reason": "Local score 3: 1 pain, 1 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How I Built a $10K/Month Personal Training Business",
       "text": "Search: fitness coach getting clients",
       "url": "",
@@ -1592,6 +1582,16 @@
     },
     {
       "source": "YouTube",
+      "title": "Collecting Cash Up Front And Better Clients",
+      "text": "Search: Charlie Johnson fitness business",
+      "url": "",
+      "time": "2026-12-25T01:03:51.917177",
+      "status": "keep",
+      "reason": "Direct reference to Charlie Johnson, a fitness business coach who teaches online fitness coaches about client acquisition and payment strategies - the title indicates specific business tactics (cash collection, client quality) relevant to building an online coaching business.",
+      "track": "competitor"
+    },
+    {
+      "source": "YouTube",
       "title": "Change My Mind, Win $10,000",
       "text": "Search: Alex Hormozi",
       "url": "",
@@ -2143,17 +2143,17 @@
   ],
   "stats": {
     "niche_kept": 382,
-    "niche_rejected": 649,
-    "niche_scanned": 1032,
-    "comp_kept": 283,
-    "comp_rejected": 1554,
-    "comp_scanned": 1851,
+    "niche_rejected": 650,
+    "niche_scanned": 1033,
+    "comp_kept": 284,
+    "comp_rejected": 1563,
+    "comp_scanned": 1861,
     "busi_kept": 383,
     "busi_rejected": 1202,
     "busi_scanned": 1589,
-    "last_scan": "2026-12-24T20:49:09.073274",
-    "total_kept": 1048,
-    "total_rejected": 3405,
+    "last_scan": "2026-12-25T01:05:53.235189",
+    "total_kept": 1049,
+    "total_rejected": 3415,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
