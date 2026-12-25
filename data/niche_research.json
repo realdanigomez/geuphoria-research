@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "My Favorite Marketing Strategy for Getting Clients in 48 Hours (Free \\u0026 Proven)",
-      "text": "Search: fitness coach getting clients",
-      "url": "",
-      "time": "2026-10-10T06:11:06.997937",
-      "status": "reject",
-      "reason": "Local score 0: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How I Built a $10K/Month Personal Training Business",
       "text": "Search: fitness coach getting clients",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Generic topic without specific insights into fitness coach pain points, business operations, or solutions—reads as general wellness content rather than intelligence about coaching business challenges.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to Start Online Fitness Coaching in 2026 (Everything you Need to Know)",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-25T07:53:18.961275",
+      "status": "reject",
+      "reason": "Generic how-to guide lacks specific insight into actual pain points, struggles, or operational challenges that online fitness coaches face; search term indicates burnout content exists but article likely covers surface-level tactics rather than deep problem diagnosis.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1033,
+    "scanned": 1034,
     "kept": 382,
-    "rejected": 650,
-    "last_scan": "2026-12-25T01:03:38.557306",
+    "rejected": 651,
+    "last_scan": "2026-12-25T07:54:13.508126",
     "platforms": [
       "Reddit",
       "YouTube",
