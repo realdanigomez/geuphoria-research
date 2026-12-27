@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The Internet All Over Again",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T00:27:22.537052",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Paid To Just Show Up",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T00:27:22.708691",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Accountability Plus",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T00:27:22.875116",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Why We're Shutting Down",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T00:27:23.050744",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How Online Fitness Coaching Works (The Entire Business Model Explained)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T15:20:02.016524",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Alignment \\u0026 Congruency",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T15:20:02.195293",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Raw Reality of Business",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T15:20:02.370143",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Setup Trainerize",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -1152,6 +1082,36 @@
     },
     {
       "source": "YouTube",
+      "title": "Asking for referrals",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-27T02:13:36.997755",
+      "status": "keep",
+      "reason": "Referral systems directly address client acquisition, a primary pain point for fitness coaches seeking sustainable, low-cost scaling without paid advertising dependency.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "I Coached Group fitness. Here's Why I STOPPED Going.",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-27T02:13:43.089074",
+      "status": "keep",
+      "reason": "Directly addresses coach burnout and decision to exit group fitness model—reveals pain points around sustainability that coaches face and potential pivot opportunities for business model diversification.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Why I stopped group fitness classes",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-27T02:13:43.963948",
+      "status": "keep",
+      "reason": "Directly addresses coach burnout and decision-making around business model pivot—reveals why coaches abandon group classes, which informs client acquisition strategy and income sustainability challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "From Rock Bottom to Million-Dollar Coach w/ Brian Mark",
       "text": "Search: Brian Mark fitness coaching",
       "url": "",
@@ -2052,18 +2012,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 388,
-    "niche_rejected": 665,
-    "niche_scanned": 1054,
+    "niche_kept": 391,
+    "niche_rejected": 669,
+    "niche_scanned": 1061,
     "comp_kept": 284,
     "comp_rejected": 1564,
     "comp_scanned": 1862,
     "busi_kept": 383,
     "busi_rejected": 1212,
     "busi_scanned": 1599,
-    "last_scan": "2026-12-26T22:40:03.240635",
-    "total_kept": 1055,
-    "total_rejected": 3441,
+    "last_scan": "2026-12-27T02:16:48.026170",
+    "total_kept": 1058,
+    "total_rejected": 3445,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
