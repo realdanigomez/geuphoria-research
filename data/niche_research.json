@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Setup Trainerize",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T15:20:02.546881",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Create Custom Meal Plans",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Addresses general fitness form/injury concerns rather than online coach-specific pain points like client acquisition, marketing systems, or business scaling challenges.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Story Flows (getting followers to reply)",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2026-12-27T09:10:45.424555",
+      "status": "reject",
+      "reason": "Generic social media engagement tactic with no fitness coaching-specific application, client acquisition mechanics, or business model insights relevant to coaches' actual struggles.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1061,
+    "scanned": 1062,
     "kept": 391,
-    "rejected": 669,
-    "last_scan": "2026-12-27T02:14:41.339844",
+    "rejected": 670,
+    "last_scan": "2026-12-27T09:11:45.126129",
     "platforms": [
       "Reddit",
       "YouTube",
