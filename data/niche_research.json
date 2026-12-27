@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Create Custom Meal Plans",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T15:20:02.713573",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Helping a Coaching Business Doing $1M/Year Scale",
       "text": "Search: online coaching business tips",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Generic social media engagement tactic with no fitness coaching-specific application, client acquisition mechanics, or business model insights relevant to coaches' actual struggles.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Introduction to coaching",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-27T16:27:34.054532",
+      "status": "reject",
+      "reason": "Too generic and foundational; lacks specific insights into fitness coaches' actual pain points, struggles, or actionable solutions for their business challenges.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1062,
+    "scanned": 1063,
     "kept": 391,
-    "rejected": 670,
-    "last_scan": "2026-12-27T09:11:45.126129",
+    "rejected": 671,
+    "last_scan": "2026-12-27T16:28:28.533708",
     "platforms": [
       "Reddit",
       "YouTube",
