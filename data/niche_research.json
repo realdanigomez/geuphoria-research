@@ -2,56 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Helping a Coaching Business Doing $1M/Year Scale",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-14T15:20:08.394576",
-      "status": "keep",
-      "reason": "Local score 2: 0 pain, 1 goal, 1 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Helping a Coaching Business Get More Customers",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-14T15:20:08.560492",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Helping an Online Coaching Business Get to $50M/Year",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-14T15:20:08.732962",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "11 Years Of Online Fitness Coaching Knowledge In 29 Minutes",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-14T15:20:08.897116",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Free rent trap",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-14T15:20:09.057949",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "How to Exercise to Gain Energy \\u0026 Avoid Burnout | Dr. Andrew Huberman",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2949,63 @@
       "status": "reject",
       "reason": "Too generic and foundational; lacks specific insights into fitness coaches' actual pain points, struggles, or actionable solutions for their business challenges.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Build your email list",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-28T18:30:27.912940",
+      "status": "reject",
+      "reason": "Generic email marketing advice lacks specificity to fitness coaches' actual struggles; doesn't reveal their unique pain points, acquisition channels, or industry-specific challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Stop watching other PTs",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-28T18:30:28.623207",
+      "status": "reject",
+      "reason": "Generic motivational advice without specific insight into PT pain points, struggles, or actionable solutions for online fitness coaches",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Show your pricing",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-28T18:30:29.503106",
+      "status": "reject",
+      "reason": "Generic advice about pricing display lacks specifics on actual pain points, struggles, or solutions relevant to online fitness coaches' unique challenges like client acquisition, retention, or scaling.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Money back guarantee",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-28T18:30:30.338080",
+      "status": "reject",
+      "reason": "Generic money-back guarantee topic lacks specific insight into fitness coaches' actual pain points, struggles, or business challenges; no actionable intelligence about their unique problems.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Commit to being an in-person coach first",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-28T18:30:31.327717",
+      "status": "reject",
+      "reason": "Generic motivational advice about in-person coaching doesn't address the specific pain points, systems, or business challenges of online fitness coaches (client retention, automation, scaling, marketing, income optimization, etc.)",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1063,
+    "scanned": 1068,
     "kept": 391,
-    "rejected": 671,
-    "last_scan": "2026-12-28T07:43:00.795886",
+    "rejected": 676,
+    "last_scan": "2026-12-28T18:31:33.806457",
     "platforms": [
       "Reddit",
       "YouTube",
