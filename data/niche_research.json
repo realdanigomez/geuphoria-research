@@ -2,36 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "How to Exercise to Gain Energy \\u0026 Avoid Burnout | Dr. Andrew Huberman",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:11.987977",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Exercise Boosts Energy",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.132733",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How Exercise Fuels Adrenal Energy",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.330847",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Adrenal Burnout Is a Myth",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2969,43 @@
       "status": "reject",
       "reason": "Generic motivational advice about in-person coaching doesn't address the specific pain points, systems, or business challenges of online fitness coaches (client retention, automation, scaling, marketing, income optimization, etc.)",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Best Online Fitness Coaching Program to Transform Your Dream Body in 2025!",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-29T09:50:55.048758",
+      "status": "reject",
+      "reason": "This is a consumer-facing sales page, not research on fitness coaches' actual pain points, struggles, or business challenges. It provides no actionable intelligence about coach problems with client acquisition, scaling, burnout, or systems.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Discussion About My Online Coaching Program",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-29T09:50:55.724461",
+      "status": "reject",
+      "reason": "Contains only a generic discussion title with no specific pain points, strategies, or actionable insights revealed in the excerpt provided.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Outro",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2026-12-29T09:50:56.414754",
+      "status": "reject",
+      "reason": "Generic search term with no specific pain point data, findings, or actionable insights about fitness coach struggles included in the content.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1068,
+    "scanned": 1071,
     "kept": 391,
-    "rejected": 676,
-    "last_scan": "2026-12-29T02:09:30.998447",
+    "rejected": 679,
+    "last_scan": "2026-12-29T09:51:58.346279",
     "platforms": [
       "Reddit",
       "YouTube",

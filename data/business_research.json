@@ -2,66 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Alex Hormozi vs 10 Entrepreneurs",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-10-31T02:00:38.201000",
-      "status": "keep",
-      "reason": "Local score 3: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Dan Martell is Ruining Businesses",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T02:00:44.217431",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Fastest Way to Grow a Business Without Working More",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T02:00:44.329690",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Dark Side of Dan Martell’s Success (No AI)",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T02:00:44.442216",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Identifying growth walls",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.184459",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Defining the bottleneck",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.349498",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Measuring and diagnosing",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2939,73 @@
       "status": "keep",
       "reason": "Dan Martell is an influential business thinker in the creator economy; a framework for 213 weekly posts offers scalable content strategy insights directly applicable to fitness coaching content production",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The problem of work ethic",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:10.229616",
+      "status": "reject",
+      "reason": "Search query alone without actual content, article, or insights from Charlie Morgan. No specific business intelligence, strategies, or actionable lessons provided to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Work ethic as a muscle",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:10.944882",
+      "status": "reject",
+      "reason": "No actual content provided—only a search query. Contains no specific insights, strategies, or actionable intelligence to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The necessity of rest",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:11.762267",
+      "status": "reject",
+      "reason": "No actual content provided, only a search query. The title is generic wellness advice with no specific business insights, strategies, or creator economy lessons included.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The nature of focus",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:12.451360",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business strategy from Charlie Morgan cannot provide actionable intelligence for content creation or business strategy.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Internalizing motivation",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:13.128842",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or strategies from Charlie Morgan - no actionable business intelligence provided",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Overcoming resistance",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-29T09:53:13.886373",
+      "status": "reject",
+      "reason": "Search query alone with no actual content, insights, strategies, or teachings provided to evaluate for business value",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1602,
+    "scanned": 1608,
     "kept": 384,
-    "rejected": 1214,
-    "last_scan": "2026-12-29T02:11:39.165296",
+    "rejected": 1220,
+    "last_scan": "2026-12-29T09:54:13.626648",
     "platforms": [
       "YouTube",
       "Google",
