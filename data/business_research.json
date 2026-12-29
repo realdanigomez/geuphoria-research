@@ -2,26 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Measuring and diagnosing",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.509495",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Surging on the bottleneck",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.660262",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Validating results",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2979,33 @@
       "status": "reject",
       "reason": "Search query alone with no actual content, insights, strategies, or teachings provided to evaluate for business value",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "LIVE - 🔴 Picture Quiz \\u0026 The Bible Quiz | evening 7 pm [ 29-12-2026 ] #Live |  Br.Sam Ovens",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-29T17:43:50.835059",
+      "status": "reject",
+      "reason": "Title indicates a live picture and Bible quiz event with no discernible business content, strategy, or entrepreneurship lessons despite Sam Ovens' involvement.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "LIVE - 🔴 New Year Series | Morning10 am | [ 29 - 12 - 2026 ] #Live |  Br. Sam Ovens  #brSamOvens",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2026-12-29T17:43:51.656766",
+      "status": "reject",
+      "reason": "No specific business insights, strategies, or actionable intelligence provided; only a generic live stream announcement with a date and presenter name, lacking substantive content details.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1608,
+    "scanned": 1610,
     "kept": 384,
-    "rejected": 1220,
-    "last_scan": "2026-12-29T09:54:13.626648",
+    "rejected": 1222,
+    "last_scan": "2026-12-29T17:44:47.173181",
     "platforms": [
       "YouTube",
       "Google",

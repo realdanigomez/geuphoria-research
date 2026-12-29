@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Adrenal Burnout Is a Myth",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.470711",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "3 Brain Areas That Power Energy",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.636392",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Loop: Choice, Exercise \\u0026 Energy",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.801629",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Core Muscles \\u0026 Adrenal Activation",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:12.975101",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Best Exercises for More Energy",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-14T15:20:13.155311",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "It Knows You're Hungover",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-14T19:33:42.886036",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Biggest Opportunity",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-15T01:16:55.838487",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Converting content (30%)",
       "text": "Search: fitness coach getting clients",
       "url": "",
@@ -2999,13 +2929,83 @@
       "status": "reject",
       "reason": "Generic search term with no specific pain point data, findings, or actionable insights about fitness coach struggles included in the content.",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "If You're a Burned Out Gym Owner, Watch This",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:36.986612",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a critical pain point for fitness coaches. The search term indicates real demand for solutions to this problem, suggesting coaches actively seek help managing workload and stress, which is essential intelligence for content positioning and product development.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How many gym owners are close to quitting",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:37.897545",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a critical pain point for fitness coaches affecting retention, mental health, and business sustainability; understanding quit rates and underlying causes provides actionable insights for positioning coaching solutions that prevent burnout.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Chris Cooper’s first burnout as a gym owner",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:38.670655",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a primary pain point for fitness coaches—and provides real case study insights into causes and management strategies applicable to online coaching business models.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Chris Cooper's second ",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:39.263671",
+      "status": "reject",
+      "reason": "Generic search term with no specific data, insights, or actionable intelligence about fitness coaches' burnout causes or solutions",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "What burnout is and how it shows up",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:40.146558",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a critical pain point for fitness coaches affecting retention, pricing power, and business sustainability; understanding burnout manifestations helps coaches identify when they need to implement systems/scaling solutions.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Signs of burnout gym owners think are normal",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:41.137393",
+      "status": "keep",
+      "reason": "Directly addresses burnout—a primary pain point for fitness coaches—and reveals normalized warning signs they may overlook, enabling targeted positioning around burnout prevention and sustainable business practices.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How to get space from your own gym",
+      "text": "Search: fitness coach burnout",
+      "url": "",
+      "time": "2026-12-29T17:41:41.859210",
+      "status": "reject",
+      "reason": "Generic burnout advice about physical space doesn't address online coaches' specific pain points around client management, marketing, systems, or scaling their digital business.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1071,
-    "kept": 391,
-    "rejected": 679,
-    "last_scan": "2026-12-29T09:51:58.346279",
+    "scanned": 1078,
+    "kept": 396,
+    "rejected": 681,
+    "last_scan": "2026-12-29T17:42:36.797176",
     "platforms": [
       "Reddit",
       "YouTube",
