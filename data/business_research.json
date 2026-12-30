@@ -2,76 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Validating results",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.817989",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Building an empowered team",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-10-31T14:41:00.964860",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "1 Centi-Millionaire vs 10 Millionaires",
-      "text": "Search: Alex Hormozi",
-      "url": "",
-      "time": "2026-11-01T08:41:24.368408",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "Answering Your Deepest Questions | Charlie Morgan",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-11-02T12:46:22.870989",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to switch from a scarcity mindset to an abundance mindset",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-11-02T12:46:23.017964",
-      "status": "keep",
-      "reason": "Local score 2: business insight markers",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "How To Know When To Fire An Employee, And When It's On You",
-      "text": "Search: Dan Martell",
-      "url": "",
-      "time": "2026-11-02T12:46:25.993173",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
-      "title": "5 things that will make you wealthy",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-11-02T22:08:11.581748",
-      "status": "reject",
-      "reason": "Local score 1: below threshold",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "If you only watch one sales video, make it this one",
       "text": "Search: Dan Martell",
       "url": "",
@@ -2999,13 +2929,83 @@
       "status": "reject",
       "reason": "No specific business insights, strategies, or actionable intelligence provided; only a generic live stream announcement with a date and presenter name, lacking substantive content details.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The gap between desire and action",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:13.744981",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons provides no actionable intelligence or strategy to extract.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "My journey to success",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:14.380348",
+      "status": "reject",
+      "reason": "No actual content provided, only a search query. Contains no specific insights, strategies, or actionable intelligence to analyze.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The intensity of success",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:15.052683",
+      "status": "reject",
+      "reason": "Search query alone without actual content, article, or insights from Charlie Morgan—no actionable intelligence to evaluate",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Suffering as fuel",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:15.661876",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific insights. No actionable business intelligence provided to evaluate.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Engineering your motivation",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:16.404775",
+      "status": "reject",
+      "reason": "Search query alone without actual content, findings, or specific insights about motivation engineering or business strategy from Charlie Morgan",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "The truth about pain",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:17.167646",
+      "status": "reject",
+      "reason": "No actual content provided—only a search query for Charlie Morgan. Without the actual article/video substance, there's no specific business insight, strategy, or intelligence to evaluate.",
+      "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "Perspectives on time and growth",
+      "text": "Search: Charlie Morgan business",
+      "url": "",
+      "time": "2026-12-30T11:33:17.826326",
+      "status": "reject",
+      "reason": "Search query alone without actual content, insights, or specific business lessons from Charlie Morgan - no actionable intelligence present",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1610,
+    "scanned": 1617,
     "kept": 384,
-    "rejected": 1222,
-    "last_scan": "2026-12-30T03:40:15.363078",
+    "rejected": 1229,
+    "last_scan": "2026-12-30T11:34:17.720129",
     "platforms": [
       "YouTube",
       "Google",
