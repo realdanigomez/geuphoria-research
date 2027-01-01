@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "The Most Valuable Productivity Training You’ll Ever Watch",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-11-06T22:42:52.962282",
-      "status": "reject",
-      "reason": "Search query alone without actual content, insights, or strategies provided—no actionable intelligence to evaluate",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "Why This Is Different",
       "text": "Search: Charlie Morgan business",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Title mentions Sam Ovens but finding contains only a search query with no actual content, context, or specific details about why he shut down his business or what lessons apply.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "If You Want 2027 to Be the Best Year of Your Life, Watch This.",
+      "text": "Search: Alex Hormozi",
+      "url": "",
+      "time": "2027-01-01T23:58:40.719727",
+      "status": "reject",
+      "reason": "Title is clickbait without substance; no actual content provided to evaluate for actionable business insights or strategies from Hormozi or other business thinkers.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1622,
+    "scanned": 1623,
     "kept": 384,
-    "rejected": 1234,
-    "last_scan": "2027-01-01T18:07:55.279981",
+    "rejected": 1235,
+    "last_scan": "2027-01-01T23:59:42.903555",
     "platforms": [
       "YouTube",
       "Google",
