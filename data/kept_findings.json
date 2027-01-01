@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Essential business systems",
-      "text": "Search: online coaching business tips",
-      "url": "",
-      "time": "2026-10-15T19:57:47.238082",
-      "status": "keep",
-      "reason": "Local score 2: 0 pain, 1 goal, 1 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "the online fitness coaching space is broken.... I'm leaking my $5,000 course (2h42m)",
       "text": "Search: online fitness coach struggling",
       "url": "",
@@ -1052,6 +1042,36 @@
     },
     {
       "source": "YouTube",
+      "title": "Crafting a standout offer",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2027-01-01T02:24:13.657477",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition, a primary pain point for fitness coaches seeking to grow their business and revenue",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Turning DMs into booked calls",
+      "text": "Search: fitness coach getting clients",
+      "url": "",
+      "time": "2027-01-01T02:24:15.237032",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition pain point—converting DM engagement into sales conversations, a core struggle for fitness coaches scaling their business without ad spend.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Turning DMs into booked calls",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-01T02:24:22.618738",
+      "status": "keep",
+      "reason": "Directly addresses client acquisition pain point—converting prospect engagement into revenue through booking systems, a core bottleneck for scaling online fitness coaching businesses.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
       "title": "$50 Million of High Ticket Sales Advice in Under 31 Minutes",
       "text": "Search: Brian Mark fitness coaching",
       "url": "",
@@ -1912,18 +1932,18 @@
     }
   ],
   "stats": {
-    "niche_kept": 399,
-    "niche_rejected": 686,
-    "niche_scanned": 1086,
+    "niche_kept": 402,
+    "niche_rejected": 694,
+    "niche_scanned": 1097,
     "comp_kept": 289,
     "comp_rejected": 1584,
     "comp_scanned": 1887,
     "busi_kept": 384,
-    "busi_rejected": 1233,
-    "busi_scanned": 1621,
-    "last_scan": "2026-12-31T21:45:02.282717",
-    "total_kept": 1072,
-    "total_rejected": 3503,
+    "busi_rejected": 1234,
+    "busi_scanned": 1622,
+    "last_scan": "2027-01-01T02:27:30.239569",
+    "total_kept": 1075,
+    "total_rejected": 3512,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",
