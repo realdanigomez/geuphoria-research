@@ -1941,7 +1941,7 @@
     "busi_kept": 384,
     "busi_rejected": 1234,
     "busi_scanned": 1622,
-    "last_scan": "2027-01-01T02:27:30.239569",
+    "last_scan": "2027-01-01T10:03:12.937764",
     "total_kept": 1075,
     "total_rejected": 3512,
     "ai_model": "claude-haiku-4-5",
