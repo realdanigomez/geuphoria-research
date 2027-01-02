@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Intro and why this conversation matters",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-17T13:26:15.198276",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Stoicism, alignment, and emotional control",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -1853,17 +1843,17 @@
   ],
   "stats": {
     "niche_kept": 402,
-    "niche_rejected": 702,
-    "niche_scanned": 1105,
+    "niche_rejected": 703,
+    "niche_scanned": 1106,
     "comp_kept": 289,
     "comp_rejected": 1584,
     "comp_scanned": 1887,
     "busi_kept": 384,
     "busi_rejected": 1236,
     "busi_scanned": 1624,
-    "last_scan": "2027-01-02T05:08:35.372318",
+    "last_scan": "2027-01-02T12:33:53.349091",
     "total_kept": 1075,
-    "total_rejected": 3522,
+    "total_rejected": 3523,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

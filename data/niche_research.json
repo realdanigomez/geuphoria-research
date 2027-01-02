@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Intro and why this conversation matters",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-17T13:26:15.198276",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Stoicism, alignment, and emotional control",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Too generic and lacks specific actionable intelligence about fitness coaches' actual pain points, struggles, or solutions—could apply to any online business",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "online fitness coaching in 2027 (my honest prediction)",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2027-01-02T12:30:44.696769",
+      "status": "reject",
+      "reason": "Contains speculation about future predictions rather than current, actionable intelligence about specific pain points, struggles, or solutions online fitness coaches face today.",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1105,
+    "scanned": 1106,
     "kept": 402,
-    "rejected": 702,
-    "last_scan": "2027-01-02T05:06:28.825777",
+    "rejected": 703,
+    "last_scan": "2027-01-02T12:31:47.129793",
     "platforms": [
       "Reddit",
       "YouTube",
