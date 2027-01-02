@@ -2,16 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "Why This Is Different",
-      "text": "Search: Charlie Morgan business",
-      "url": "",
-      "time": "2026-11-06T22:42:53.667399",
-      "status": "reject",
-      "reason": "Search query alone with no actual content, insights, or substantive material to evaluate for business value",
-      "track": "business"
-    },
-    {
-      "source": "YouTube",
       "title": "So Let's Talk About You",
       "text": "Search: Charlie Morgan business",
       "url": "",
@@ -2999,13 +2989,23 @@
       "status": "reject",
       "reason": "Title is clickbait without substance; no actual content provided to evaluate for actionable business insights or strategies from Hormozi or other business thinkers.",
       "track": "business"
+    },
+    {
+      "source": "YouTube",
+      "title": "LIVE - 🔴 Special Testimonies | Morning10 am | [ 2 - 1 - 2027 ] #Live |  Br. Sam Ovens  #brSamOvens",
+      "text": "Search: Sam Ovens",
+      "url": "",
+      "time": "2027-01-02T05:07:41.137357",
+      "status": "reject",
+      "reason": "Title suggests a live stream event but no actual content, insights, or strategies are provided—only a date, time, and speaker name. Without substantive business lessons or actionable intelligence, this is merely a promotional announcement.",
+      "track": "business"
     }
   ],
   "stats": {
-    "scanned": 1623,
+    "scanned": 1624,
     "kept": 384,
-    "rejected": 1235,
-    "last_scan": "2027-01-01T23:59:42.903555",
+    "rejected": 1236,
+    "last_scan": "2027-01-02T05:08:35.368654",
     "platforms": [
       "YouTube",
       "Google",

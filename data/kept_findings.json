@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "the online fitness coaching space is broken.... I'm leaking my $5,000 course (2h42m)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.579618",
-      "status": "keep",
-      "reason": "Local score 6: 2 pain, 1 goal, 1 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to create your niche",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.723959",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Crafting your offer",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.859432",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "What you need",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.010648",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to structure",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.143295",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Pricing",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.276908",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Group Calls",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.416808",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Systems Every Online Coach Needs To Avoid Burnout (Week 2/100)",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-17T13:26:15.042936",
-      "status": "keep",
-      "reason": "Local score 3: 1 pain, 1 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Intro and why this conversation matters",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -1933,17 +1853,17 @@
   ],
   "stats": {
     "niche_kept": 402,
-    "niche_rejected": 694,
-    "niche_scanned": 1097,
+    "niche_rejected": 702,
+    "niche_scanned": 1105,
     "comp_kept": 289,
     "comp_rejected": 1584,
     "comp_scanned": 1887,
     "busi_kept": 384,
-    "busi_rejected": 1235,
-    "busi_scanned": 1623,
-    "last_scan": "2027-01-01T23:59:42.907231",
+    "busi_rejected": 1236,
+    "busi_scanned": 1624,
+    "last_scan": "2027-01-02T05:08:35.372318",
     "total_kept": 1075,
-    "total_rejected": 3513,
+    "total_rejected": 3522,
     "ai_model": "claude-haiku-4-5",
     "niche_platforms": [
       "Reddit",

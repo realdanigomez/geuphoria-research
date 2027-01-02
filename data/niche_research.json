@@ -2,86 +2,6 @@
   "entries": [
     {
       "source": "YouTube",
-      "title": "the online fitness coaching space is broken.... I'm leaking my $5,000 course (2h42m)",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.579618",
-      "status": "keep",
-      "reason": "Local score 6: 2 pain, 1 goal, 1 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to create your niche",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.723959",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Crafting your offer",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:05.859432",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "What you need",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.010648",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "How to structure",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.143295",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Pricing",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.276908",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "Group Calls",
-      "text": "Search: online fitness coach struggling",
-      "url": "",
-      "time": "2026-10-17T09:34:06.416808",
-      "status": "keep",
-      "reason": "Local score 2: 1 pain, 0 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
-      "title": "The Systems Every Online Coach Needs To Avoid Burnout (Week 2/100)",
-      "text": "Search: fitness coach burnout",
-      "url": "",
-      "time": "2026-10-17T13:26:15.042936",
-      "status": "keep",
-      "reason": "Local score 3: 1 pain, 1 goal, 0 identity, 0 journey",
-      "track": "niche"
-    },
-    {
-      "source": "YouTube",
       "title": "Intro and why this conversation matters",
       "text": "Search: fitness coach burnout",
       "url": "",
@@ -2999,13 +2919,93 @@
       "status": "reject",
       "reason": "Generic sales advice without specific application to fitness coaching business model, client types, or fitness industry constraints",
       "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "online fitness coaching is changing in 2027 (be ready)",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2027-01-02T05:05:21.737443",
+      "status": "reject",
+      "reason": "Title is speculative future prediction without specific pain points or actionable insights; search query alone doesn't indicate the content addresses concrete coach problems like client retention, pricing strategy, or lead generation systems.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "A massive change is coming in 2027",
+      "text": "Search: online fitness coach struggling",
+      "url": "",
+      "time": "2027-01-02T05:05:22.501677",
+      "status": "reject",
+      "reason": "The finding is vague and lacks specific details about fitness coaches' actual problems—\"massive change in 2027\" provides no actionable intelligence about their pain points, strategies, or solutions.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "How To Start An Online Coaching Business (full blueprint)",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:28.555165",
+      "status": "reject",
+      "reason": "Generic blueprint lacks specific pain points or solutions for fitness coaches; \"tips\" suggests surface-level content without actionable depth on their unique struggles like client retention, pricing strategy, or scaling systems.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Picking your market",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:29.351876",
+      "status": "reject",
+      "reason": "Too generic and broad; lacks specific insights into fitness coaches' actual pain points, struggles, or actionable solutions relevant to their niche",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Research",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:30.049737",
+      "status": "reject",
+      "reason": "Too vague and generic. \"Online coaching business tips\" is a broad search term without specific insights into fitness coaches' actual pain points, struggles, or business challenges.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Product design",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:30.932485",
+      "status": "reject",
+      "reason": "Too generic and broad; lacks specific insights into fitness coaches' actual pain points, struggles, or business challenges. \"Online coaching business tips\" could apply to any coaching niche and doesn't reveal fitness-specific problems worth understanding.",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Case study launch",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:31.566341",
+      "status": "reject",
+      "reason": "Too generic and vague; lacks specific insights into coaches' actual pain points, struggles, or actionable strategies beyond surface-level \"tips\"",
+      "track": "niche"
+    },
+    {
+      "source": "YouTube",
+      "title": "Marketing, sales \\u0026 scaling",
+      "text": "Search: online coaching business tips",
+      "url": "",
+      "time": "2027-01-02T05:05:32.194532",
+      "status": "reject",
+      "reason": "Too generic and lacks specific actionable intelligence about fitness coaches' actual pain points, struggles, or solutions—could apply to any online business",
+      "track": "niche"
     }
   ],
   "stats": {
-    "scanned": 1097,
+    "scanned": 1105,
     "kept": 402,
-    "rejected": 694,
-    "last_scan": "2027-01-01T23:57:36.212264",
+    "rejected": 702,
+    "last_scan": "2027-01-02T05:06:28.825777",
     "platforms": [
       "Reddit",
       "YouTube",
